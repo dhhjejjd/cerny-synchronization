@@ -1,0 +1,148 @@
+\documentclass[11pt]{article}
+\usepackage{fontspec,geometry}
+\setmainfont{Times New Roman}
+\geometry{a4paper,margin=22mm}
+\begin{document}
+\section*{Hard Pairs and Reset Thresholds in Synchronizing Automata}
+
+\textit{Structural bounds, extremal families, and first-letter constraints}
+
+\section*{Abstract}
+
+A long reset word can arise because a large image is hard to compress or because the last two surviving states are hard to merge. We relate these costs by counting four-cycles in the graph of pairs whose merging distance exceeds a given budget. For an automaton with n ≥ 196 states to violate the Černý bound, more than \(n^{3/2}\)/20 four-cycles must consist entirely of pairs requiring more than n letters. Independently, we determine the exact maximum reset threshold for automata preserving a connected bipartite graph: it is n(n−1)/2 for every n ≥ 2. For strongly connected automata preserving a complete bipartite graph, the maximum is n+1 for every n ≥ 6, attained over a binary alphabet. We relate these results to congruence lifting and to exhaustive classifications with a prescribed first letter. The general conjecture remains open.
+
+\section*{1   The two costs of synchronization}
+
+A word acts on the right of a finite state set Q. All transition maps are total. For a nonempty subset S, write d(S) for the minimum length of a word sending S to a singleton. Our automata are synchronizing, so every d(S) is finite. The reset threshold is L = d(Q). Černý's conjecture asks whether L ≤ (n−1)² for every alphabet and every n = |Q|. Volkov [1] surveys the distinction between compressing a given subset and finding some compressible subset of the same size.
+
+We use two graphs on Q. The hard-pair graph changes with the distance budget and need not be preserved by a single letter. An invariant graph has a different hypothesis: every letter sends an edge to an edge or a singleton. Confusing these graphs would invalidate both the counting argument in Section 2 and the dimension argument in Section 4.
+
+The direct bounds in Sections 2–5 require no hypothesis on smaller automata. Section 6 uses induction only where explicitly stated. Section 7 gives binary first-letter results and separates finite computation from analytic bounds. The supplement contains the longer case proofs, programs and output records; the principal graph bounds are proved below.
+
+\newpage
+\section*{2   Counting hard configurations along a compression path}
+
+For an integer h ≥ 0 let H\textsubscript{h} have an edge xy when d(\{x,y\}) > h. Write E, T and C for its numbers of edges, triangles and unoriented simple four-cycles. Chords are permitted: a complete graph on four vertices contributes three cycles. Put P\textsubscript{j} = binom(n−j+2,2), and let U\textsubscript{h} be the sum of min(h,P\textsubscript{j}) over j = 2,…,n. We use the Frankl–Pin bound P\textsubscript{j} on the shortest strict compression of a specified j-set [1, Eq. (7)].
+
+\textbf{Theorem 1. For every synchronizing automaton, L ≤ U\textsubscript{h} + E + T + 2C/3 ≤ U\textsubscript{h} + 4(E+C)/3.}
+
+Proof. Start at any j-set and follow a shortest word that strictly reduces its cardinality. If its length is ℓ, the ℓ source sets all have size j. Whenever the remaining suffix has length greater than h, the source set is a clique of H\textsubscript{h}, since an easy pair would give a shorter compression. At each such source choose a pair merged by the remaining suffix. No earlier source contains both endpoints: applying that same suffix earlier would already compress the starting set.
+
+For j=2 these early sources use at most E edges, and for j=3 at most T triangles. For j≥4 adjoin any two other source vertices to the chosen pair. Each choice gives three four-cycles. None was counted at an earlier source, since using all four vertices requires both endpoints of the chosen pair. In particular this argument also counts the cycle in which the chosen pair is a diagonal. The excess over h is at most C/[3 binom(j−2,2)].
+
+At each rank take the smaller of the resulting bound and P\textsubscript{j}. Continue from the actual endpoint of the compression; a skipped rank costs nothing. The inequality min(P,h+x) ≤ min(P,h)+x and the telescoping sum of 1/binom(u,2) over u≥2, which equals 2, give the first bound. This summation allows the same cycle to occur at different ranks.
+
+Let t\textsubscript{uv} count common neighbours. Summing binom(t\textsubscript{uv},2) over all unordered pairs counts each four-cycle twice, once per diagonal. Also 3T is the sum of t\textsubscript{uv} over edges. Since t ≤ 1+binom(t,2) for every nonnegative integer t, we obtain 3T ≤ E+2C. Substitution proves the second bound. □
+
+The use of the shortest word is local to a single rank. We make no claim that concatenating shortest compressions yields a shortest reset word.
+
+\newpage
+\section*{3   A necessary four-cycle density}
+
+\textbf{Theorem 2. If n ≥ 106 and Hₙ contains no four-cycle, then L ≤ (n−1)². If n ≥ 196 and L > (n−1)², then Hₙ contains more than \(n^{3/2}\)/20 four-cycles.}
+
+Proof. Put d̄ = 2E/n. Counting length-two paths by their middle vertex and using the sum of squares inequality gives n d̄(d̄−1)/2 ≤ Σ binom(deg(v),2) = Σ t\textsubscript{uv} ≤ binom(n,2)+2C. Solving the quadratic and bounding the square root by its tangent at 4n gives
+
+\begin{center}E ≤ (n/4)(1 + √(4n−3+16C/n)) ≤ \(n^{3/2}\)/2 + n/4 + C/√n.\end{center}
+
+The saving B = n(n−1)−Uₙ at rank j=n−i is the positive part of n−(i+1)(i+2)/2. Since (i+1)(i+2) ≤ (i+3/2)², summing the decreasing function (n−x²/2)₊ at points x=i+3/2 dominates its integral from 3/2 to √(2n). For n≥8 all its positive summands occur at valid ranks. Hence
+
+\begin{center}B ≥ (2√2/3)\(n^{3/2}\) − 3n/2 + 9/16.\end{center}
+
+Theorem 1 fits the square budget if B ≥ 4(E+C)/3+n−1. When C=0 it suffices that [2(√2−1)/3]√n ≥ 17/6, which holds from n=106. When C ≤ \(n^{3/2}\)/20 the extra cost 4(E+C)/3 is at most (11/15)\(n^{3/2}\)+2n/5. The remaining margin is at least (2√2/3−11/15)\(n^{3/2}\)−29n/10+25/16, positive for √n≥14. □
+
+For any fixed α < (√2−1)/2, sufficiently large counterexamples must have C > α\(n^{3/2}\). More generally the same conclusion for H\textsubscript{h}, with h=n+floor(c√n) and c≥0, follows if c+4α/3 < 2(√2−1)/3: the baseline increases by at most c\(n^{3/2}\), while its early-rank saving can only increase.
+
+\textbf{A sharp limitation of the method.} In the classical Černý automaton the letter b adds one modulo n, and a moves 0 to 1 and fixes every other state. In at most n letters each individual trajectory can undergo at most one effective a, since two such occurrences require at least n−1 intervening copies of b. Two distinct starting points that coalesce must therefore be cyclic neighbours. Conversely any neighbouring pair merges after at most n−1 rotations and one a. Thus Hₙ is the complement of a cycle. It has order n⁴ four-cycles, although the machine attains the conjectured square bound [1]. Dense hard graphs alone cannot certify a counterexample.
+
+\newpage
+\section*{4   Invariant graphs and prescribed subsets}
+
+\textbf{Theorem 3. Suppose each letter sends edges of a connected bipartite graph on Q to edges or singletons. Every specified connected j-set, j≥2, can be strictly compressed within n−j+1 letters. The largest reset threshold in this class is binom(n,2).}
+
+Proof. Assign the two parts signs +1 and −1, forming a column σ. For a spanning tree on the specified set take the unsigned edge rows eₓ+eᵧ. They are independent: in a dependence the leaf coordinate forces its incident coefficient to vanish, and the argument repeats. Write Vᵢ for the span of all images of these rows under words of length at most i, acting by deterministic transition matrices. As long as no word of that length compresses the set, every row is still an edge row, so Vᵢ lies in the hyperplane annihilating σ.
+
+If two successive spaces coincide, the earlier space is invariant under every letter. A reset word then sends a tree row to 2e_z in this space, impossible in the hyperplane. Starting from dimension j−1, the dimension therefore cannot grow for n−j+1 steps without compression. Images of connected sets remain connected because paths map to walks with possible repetitions. Summing the costs proves the upper bound.
+
+For equality use Rystsov's sink automaton [1, Prop. 3.3 and Fig. 18; 2]. Its star has centre 0. One letter sends leaf 1 to 0; other letters interchange consecutive leaves i and i+1. Unspecified states are fixed. For a current image the sum of its indices drops by at most one per letter. It starts at binom(n,2) and must end at zero. Moving the leftmost occupied leaf to 1 and then deleting it achieves one unit per step. The example is already a complete bipartite graph. □
+
+\textbf{Directed extension.} On a preserved digraph suppose b weak components admit labels modulo a fixed h≥2 that increase by one on every arc. If a reset word can end in any one of those components, a weakly connected j-set compresses within n−b−j+2 steps. Indeed, take a primitive hth root λ and rows eᵧ−λeₓ for arcs x→y. Each labelled component contributes an independent annihilating column taking the value λ raised to the vertex label there and zero elsewhere. The edge-row span has dimension at most n−b. A tree supplies j−1 independent initial rows; the prescribed reset endpoint gives a row (1−λ)e_z outside that span. The preceding growth argument applies.
+
+In a smallest counterexample every component of every ordered-pair orbit must consequently have signed closed-walk lengths with greatest common divisor one. The orbit contains the arcs (pw,qw) with pw ≠ qw. A walk counts +1 along a chosen arc and −1 against it. A common divisor h≥2 gives a labelling by path length from a root; if all lengths are zero take h=2. The components form a congruence. Reset its smaller m-state quotient, then compress the entire destination component of size k. The sink reduction in Section 6 supplies strong connectivity and hence the required reset endpoint. The cost is at most (m−1)²+(k−1)(n−1) ≤ (n−1)² since k−1≤n−m.
+
+\newpage
+\section*{5   The strongly connected complete bipartite case}
+
+\textbf{Theorem 4. For strongly connected machines preserving a complete bipartite graph the reset threshold is at most n+1. For every n≥6 a binary machine attains equality.}
+
+Proof of the bound. A letter of rank two sends the connected graph to an edge; Theorem 3 then gives a total of at most n. A constant letter suffices on its own. Assume all letters have rank at least three. Starting from an edge, a reset word eventually collapses an edge by some letter a, to a vertex c. Every input is adjacent to one of its endpoints, so Qa lies in the closed neighbourhood N[c]. Choose two different image vertices other than c. They lie on the same side, and their preimages must lie on the same side. Every vertex of the opposite input side B therefore maps to c: within N[c] only c is adjacent or equal to both chosen images. One endpoint d of the collapsed input edge lies outside B, so a maps N[d], consisting of B and d, to c. A word w of length at most n−1 takes c to d. Then awa resets, since the image of N[c] under w lies in N[d].
+
+\textbf{Even order.} Let n=2m≥6, with b the cyclic shift, and let a send all even states and n−1 to 0 while fixing the remaining odd states. Parity gives the two parts. The word consisting of a, n−1 rotations and a resets. An optimal word begins and ends with a, since b is a permutation. After the first a the image contains 0 and m−1 odd states. A run of t rotations followed by a with even t translates the odd survivors, removing at most one. With odd t it replaces them by the sole odd residue t modulo n, unless that residue is n−1 and is removed. After the last odd run, its rotations and all subsequent rotations must together number at least n−1 to remove that residue. If every run is even, the initial survivor 1 requires at least n−2 rotations, and deleting m−1≥2 survivors requires at least two further letters a. Both cases cost at least n+1.
+
+\textbf{Odd order.} Put d=n−1 for odd n≥7. Letter b maps 0 to 1 and cycles 1,…,d. Letter a maps all odd states and d to 0, maps 0 to 1, and sends each positive even i<d to i−1. These maps preserve cross-part edges up to collapse. The b-cycle reaches 0 via a and is reached from 0 via b, proving strong connectivity. The word consisting of a, d copies of b and a resets. After any initial run of b and the first a the image includes 0,1,3 (use the inputs 1,2,4). Track 0 and 1. They stay across the partition until their merger, which requires the even endpoint to reach d before reading a. An index increases by at most one per step. Reaching d in d−1 steps is possible only from 1 by applying b throughout. But these steps send 3 to 2, which the final a sends to 1 while d goes to 0. Thus at least d+1 steps follow the first a, giving n+1 in all. □
+
+\newpage
+\section*{6   Lifting a reset word from a quotient}
+
+A congruence partitions Q into blocks that every letter maps into blocks. Let m be the number of blocks. The threshold is at most the quotient threshold plus Σ binom(|X|+1,3), summed over blocks X. To see this, start within the block reached after resetting the quotient. On a shortest strict-compression path, the chosen suffix pair at each source is absent from every earlier source, as in Section 2. Apply the Frankl–Pin sequence bound separately to the sources in each block and sum over ranks. For a block of size s its total contribution is Σ binom(s−j+2,2)=binom(s+1,3), with 2≤j≤s. In particular, if the quotient satisfies its square bound, so does the original machine whenever the maximum block size k obeys k(k+1)≤6(n+m−2).
+
+The induction premise is justified in a smallest counterexample. Such a machine is strongly connected: synchronization forces a unique sink component. With t states outside it and j surviving outside points, the shortest path from any such point into the sink has length at most t−j+1, since it avoids the other outside image points internally. Clearing all outside points costs at most t(t+1)/2. Adding the square bound on the smaller sink component fits the original budget.
+
+\textbf{Return words on a specified image.} Let I have q≥2 points in one block. For each block B assume a word from I into B of rank f and a word from the whole of B into I of rank g. Write a and b for the maximum outward and return lengths, respectively, and H for the sum over blocks of q−f+|B|−g. There is a synchronizing automaton on I whose letters expand to physical words of length at most a+b+H+1.
+
+Proof. Complete every prefix of length at most D=a+H+1 from I by its designated return. If these letters have minimum word rank r>1, take the uniform row on a minimum image. Its successors are uniform on transversals of the kernel of a fixed minimum-rank word. Their span Z contains no unit row, since the masses of its r kernel classes are equal. Write z=dim Z. The span of physical images of Z through depth a has dimension at least mz−Σ(q−f), using the disjoint outward block supports. Through depth D each block component must map into Z under its designated return, giving dimension at most mz+Σ(|B|−g). The depth-D space contains no unit row, as its return would give one in Z. Each intermediate depth must strictly increase dimension: a plateau gives letter invariance and an original reset word then produces a unit row. The required H+1 increases exceed the difference of the two bounds. □
+
+Applying these methods and the case analyses in Supplement S6 rules out the 23-state block profiles (9,14), (10,13) and (11,12) in a smallest counterexample. The bound is 483 in each profile under the smaller-state premise. Earlier block-size exclusions, including the seven-point case with finite auxiliary classification, are documented in S2–S5. No square bound for every machine of order 22 is assumed as an established theorem. Related low-rank auxiliary machines appear in [3]; quotient inheritance is studied in [6].
+
+\newpage
+\section*{7   First letters and the cost of a greedy choice}
+
+For a binary machine let G be the set of letters of minimum image rank. Define L\textsubscript{min} = 1+min d(Qx) over x in G, and Δ=L\textsubscript{min}−L. For every x, prefixing x to a shortest reset word gives a reset word from Q. Conversely x followed by a reset of Qx resets Q. Thus 1+d(Qx) is L or L+1. When Δ=1 the ranks are distinct, both letters are singular and the lower rank is at least two: a permutation cannot begin a shortest word, equal ranks include every possible first letter, and a constant letter resets immediately. Writing a for the lower-rank letter, one has d(Qa)=L and d(Qb)=L−1; inclusion Qa contained in Qb would contradict monotonicity.
+
+\textbf{Finite classification.} Let M(n) maximize L subject to Δ=1. The qualifying sets at orders 2 and 3 are empty. For orders 4, 5, 6 and 7 the exhaustive values are 3, 10, 18 and 27, respectively. At order 4 there are 1,152 qualifying labelled machines: 720 of threshold 2 and 432 of threshold 3. At order 6 the count is 79,315,920, including 720 maximizers. States retain their labels; exchange of the two letters is counted once. The order-seven search fixes the lower-rank map up to conjugacy and scans larger singular ranks. Conjugation preserves distances; strict rank order fixes the letter labels. The archived run used 282 representatives and tested 82,432,140 candidate pairs after filtering. A maximizing pair, in state order starting with zero, is (5,3,5,4,1,0,0) and (1,6,0,4,3,2,1). See Supplement S1 for source and search boundaries.
+
+\textbf{Unbounded order.} For m=n−1≥4 use the m-state core with y advancing i to i+1 and the last state to 1, and x advancing i to i+1 for i<m−2 and sending the final two states to 0. Its threshold is L=(m−1)(m−2), with a shortest word ending in x [4, Thm. 6]. Split state 1 into two copies: x always lands in the original representatives; y sends projection 0 to the new copy and otherwise follows the original rule. All transitions depend on the source projection. The quotient gives the lower bound L, and the final x lifts the core word to an actual reset. Both copies are reachable from 0, giving strong connectivity. The letter ranks are m−1 and m.
+
+The projected x-image is U=\{0,…,m−2\}. Put F=L−1=m(m−1)−m−(m−1). Every simple core cycle has length m or m−1, by following the advancing edges to the final two states. F is not a nonnegative combination of those lengths, by reduction modulo m. A length-F reset of U to an element of U would give a closed walk of length F. To end at m−1, the path from 0 must reduce after deleting cycles to the unique simple path of length m−1, again impossible. Any shorter reset could be padded to F. Thus d(U)≥L and Δ=1. This yields (n−1)²−M(n)≤3n−5. A positive linear lower bound on that gap remains open.
+
+\newpage
+\section*{8   Failed local budgets and the remaining problem}
+
+Shortest pair-merging words need not concatenate to a shortest reset word. In Roman's five-state machine [5], the three maps are (0,3,3,1,4), (0,2,1,3,4) and (1,0,2,4,3). Its threshold is 16. If each segment must be a shortest word for a pair in the current image, the best total is 17. Allowing one extra letter per segment restores 16 here. The finite classification in S5 finds that the one-extra-letter strategy meets the square bound for every five-state alphabet. It can already exceed the true threshold at that order.
+
+These failures persist at larger orders. Replace each state by t phases. A distinguished permutation letter advances an unready phase; any other letter clears it. In the ready phase every letter executes its base action and clears the phase. From the full machine the first input other than the distinguished permutation letter clears all phases; an effective base step from phase zero costs t. The resulting families amplify the loss from greedy merging; a six-state base with ordinary and greedy costs 11 and 16 gives costs 11t+1 and 16t+1. S4 gives the exact simulation, including segments that straddle the first phase reset.
+
+Other usable criteria concern inverse images and graph metrics. With a positive integral stationary row v for a full-support distribution on letters, a proper nonempty subset in a strongly connected machine has an inverse image of larger v-mass within n−1 steps [3]. Iterating from a maximal-weight singleton gives (n−1)(Σv−max v); uniform stationarity gives the square bound. A second lifting criterion uses connected block graphs whose metric balls have the Helly property. If letters preserve adjacency up to collapse and one block contains a leaf, steering a centre of the current image to the leaf strictly reduces its diameter until an edge remains. The supplement gives the full edge-count budget and the hypothesis on the quotient.
+
+The unresolved cases include strongly connected machines with dense hard-pair graphs and no labelled orbit component. The classical critical family already passes the four-cycle density test. A proof for these cases must distinguish hard configurations that can charge successive ranks along a common trajectory from configurations counted only in the ambient graph.
+
+\section*{References and supplementary material}
+
+[1] M. V. Volkov. Synchronization of finite automata. Russian Mathematical Surveys 77 (2022), 819–891. doi:10.4213/rm10005.
+
+[2] I. Rystsov. Reset words for commutative and solvable automata. Theoretical Computer Science 172 (1997), 273–279. doi:10.1016/S0304-3975(96)00136-3.
+
+[3] M. Berlinkov and M. Szykuła. Algebraic synchronization criterion and computing reset words. arXiv:1412.8363.
+
+[4] D. Ananichev, V. Gusev and M. Volkov. Primitive digraphs with large exponents and slowly synchronizing automata. arXiv:1302.5793.
+
+[5] M. de Bondt, H. Don and H. Zantema. Slowly synchronizing automata with fixed alphabet size. arXiv:1609.06853.
+
+[6] E. Rodaro and R. Venturi. The hereditariness problem for the Černý conjecture. arXiv:2509.17992. See also their minimal-counterexample study, arXiv:2612.02285.
+
+The accompanying archive supplies proof records, exact witness tables and executable checks. Its English index maps S1–S8 to filenames and identifies the finite runs. The analytic results above do not rely on sampling or on a claim of publication priority.
+
+\newpage
+\section*{Appendix   Scope of the supplementary results}
+
+\textbf{Small blocks and designated return costs (S1–S6).} For any nontrivial proper congruence of a smallest counterexample, the combined exclusions require minimum block size at least nine. The seven-point exclusion uses a finite auxiliary classification; the eight-point exclusion uses analytic return estimates. For two blocks, an X-to-X word of length ℓ and rank j≥2 can be followed by a strict compression of its image. Writing k=|X| and F,G for the maximal crossing ranks out of and into X, the resulting word from the whole of X has length at most 2ℓ+n−2j+3+2k−F−G. Apply the return lemma to the j-point image, using the original word as the X return and a maximal-rank crossing followed by that word as the other return. Iteration still lacks a square total budget in the general case.
+
+\textbf{Rank and expansion (S1).} A first letter of rank two leaves a specified pair, which can merge in at most binom(n,2) further steps by a simple path in the pair graph. The low-rank auxiliary construction [3] instead gives d(Qa) ≤ nB(r), where a has rank r and B(r) bounds all r-state synchronizing machines over arbitrary finite alphabets. For binary machines the project also obtains the forced-first-letter square bound for minimum rank at most four; its small-order coverage uses published finite classifications. A non-strongly-connected construction with a Černý core gives L=(n−3)² and Δ=1. Section 7's strongly connected family improves this lower bound for M(n).
+
+\textbf{Delayed mergers and inverse paths (S1–S5).} Even at four states a strategy insisting on a rank drop every n steps can fail; the corresponding inverse-image refresh rule also fails. At five states the earliest attainable pair need not be the best endpoint for a complete reset path. The correct decomposition minimizes the sum of entrance and suffix lengths over the same endpoint. In Roman's example one additional letter of segment slack suffices; the phase construction shows that the slack needed to recover the true optimum is unbounded as n grows.
+
+\textbf{Tests that do not require graph invariance (S7–S8).} If Hₙ is bipartite and n≥8, then L ≤ n²−3n+9. Every triple contains a pair mergeable within n steps. For a pair needing more than 2n−1 steps, all its word images through depth n−1 would still be hard. Their unsigned rows would lie in one sign hyperplane, contradicting the dimension-growth argument of Section 4. Starting with the rank budgets 1, 3 and 6, then using the triple bound and the final pair bound, gives the claim. Section 3 provides a different test that allows odd cycles.
+
+\textbf{Reproducing the finite checks.} From the unpacked supplement, run “python round7-check.py” for independent forward-image and inverse-preimage distances on both extremal graph families, or “node seven.js” for the seven-state first-letter search. The latter is an exhaustive run with a substantially larger computational cost. The archived logs distinguish full runs, checks of individual witnesses and sampled tests. The two extremal equalities follow from matching analytic upper and lower bounds.
+
+\end{document}

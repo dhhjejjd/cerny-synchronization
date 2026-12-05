@@ -1,0 +1,107 @@
+\documentclass[11pt]{article}
+\usepackage{fontspec,graphicx,geometry}
+\setmainfont{Times New Roman}
+\geometry{margin=23mm}
+\begin{document}
+\section*{Congruence Lifting and First-Letter Constraints in Synchronizing Automata}
+
+\section*{Abstract}
+
+A quotient reset identifies a block containing the current image. We bound the additional cost of resetting that image by constructing a synchronizing alphabet of physical return words. Under the smaller-state induction hypothesis the bound excludes three two-block profiles at order 23. For binary alphabets we construct a strongly connected family whose shortest reset words all avoid the lower-rank initial letter. A separate computer-assisted classification determines the maximum threshold with this constraint through seven states.
+
+\section*{1   A quotient reset leaves a second problem}
+
+Let L be the shortest length sending the full state set Q to one state, and d(S) the corresponding length starting at S. All machines here are complete, deterministic and synchronizing. After resetting a quotient one knows where the surviving states lie, but they may still be distinct. The main issue is the length of a word acting on that particular image. The same issue arises when the first letter has already been prescribed.
+
+\begin{center}\begin{tabular}{lp{.68\linewidth}}Symbol & Meaning\\
+Q, L, d(S) & Full state set, reset threshold and subset reset distance\\
+m, k, I & Number of blocks, size of X, specified return image\\
+f, g, H & Transport ranks (in the lemma) and their total deficiency\\
+G, Δ, M(n) & Minimum-rank letters, first-step penalty, extremal threshold\\\end{tabular}\end{center}
+\begin{center}\includegraphics[width=.9\linewidth]{figure3.pdf}\par\small Figure 3. A quotient reset places the physical image inside one block X. A further word may specify a smaller image I. Each macro letter must return the full source block to I; its physical cost is charged on expansion.\end{center}
+\textbf{Roadmap.} First bound the physical cost of returning to a specified image. Next use projection onto a smaller machine to prove a lower bound for forced first letters. The finite binary classification and the hand-checkable 23-state case certificate are independent parts of the paper.
+
+\clearpage
+\section*{2   Lifting a reset word from a quotient}
+
+A congruence partitions Q into blocks that every letter maps into blocks. Let m be the number of blocks. The threshold is at most the quotient threshold plus Σ binom(|X|+1,3), summed over blocks X. To see this, start within the block reached after resetting the quotient. On a shortest strict-compression path, the chosen suffix pair at each source is absent from every earlier source, as in Section 2. Apply the Frankl–Pin sequence bound separately to the sources in each block and sum over ranks. For a block of size s its total contribution is Σ binom(s−j+2,2)=binom(s+1,3), with 2≤j≤s. In particular, if the quotient satisfies its square bound, so does the original machine whenever the maximum block size k obeys k(k+1)≤6(n+m−2).
+
+The induction premise is justified in a smallest counterexample. Such a machine is strongly connected: synchronization forces a unique sink component. With t states outside it and j surviving outside points, the shortest path from any such point into the sink has length at most t−j+1, since it avoids the other outside image points internally. Clearing all outside points costs at most t(t+1)/2. Adding the square bound on the smaller sink component fits the original budget.
+
+\textbf{Return words on a specified image.} Let I have q≥2 points in one block. For each block B assume a word from I into B of rank f and a word from the whole of B into I of rank g. Write a and b for the maximum outward and return lengths, respectively, and H for the sum over blocks of q−f+|B|−g. There is a synchronizing automaton on I whose letters expand to physical words of length at most a+b+H+1.
+
+Proof. Complete every prefix of length at most D=a+H+1 from I by its designated return. If these letters have minimum word rank r>1, take the uniform row on a minimum image. Its successors are uniform on transversals of the kernel of a fixed minimum-rank word. Their span Z contains no unit row, since the masses of its r kernel classes are equal. Write z=dim Z. The span of physical images of Z through depth a has dimension at least mz−Σ(q−f), using the disjoint outward block supports. Through depth D each block component must map into Z under its designated return, giving dimension at most mz+Σ(|B|−g). The depth-D space contains no unit row, as its return would give one in Z. Each intermediate depth must strictly increase dimension: a plateau gives letter invariance and an original reset word then produces a unit row. The required H+1 increases exceed the difference of the two bounds. □
+
+Under the smaller-state hypothesis, Appendix A gives the complete case certificate for profiles (9,14), (10,13) and (11,12). The target is 483, one below the 23-state square bound.
+
+\clearpage
+\section*{3   Prescribing a lower-rank first letter}
+
+For a binary machine let G be the set of letters of minimum image rank. Define L\textsubscript{min} = 1+min d(Qx) over x in G, and Δ=L\textsubscript{min}−L. For every x, prefixing x to a shortest reset word gives a reset word from Q. Conversely x followed by a reset of Qx resets Q. Thus 1+d(Qx) is L or L+1. When Δ=1 the ranks are distinct, both letters are singular and the lower rank is at least two: a permutation cannot begin a shortest word, equal ranks include every possible first letter, and a constant letter resets immediately. Writing a for the lower-rank letter, one has d(Qa)=L and d(Qb)=L−1; inclusion Qa contained in Qb would contradict monotonicity.
+
+Define M(n) as the largest L among binary n-state machines with Δ=1, whenever such a machine exists.
+
+\textbf{Unbounded order.} For m=n−1≥4 use the m-state core with y advancing i to i+1 and the last state to 1, and x advancing i to i+1 for i<m−2 and sending the final two states to 0. Its threshold is L=(m−1)(m−2), with a shortest word ending in x [4, Thm. 6]. Split state 1 into two copies: x always lands in the original representatives; y sends projection 0 to the new copy and otherwise follows the original rule. All transitions depend on the source projection. The quotient gives the lower bound L, and the final x lifts the core word to an actual reset. Both copies are reachable from 0, giving strong connectivity. The letter ranks are m−1 and m.
+
+The projected x-image is U=\{0,…,m−2\}. Put F=L−1=m(m−1)−m−(m−1). Every simple core cycle has length m or m−1, by following the advancing edges to the final two states. F is not a nonnegative combination of those lengths, by reduction modulo m. A length-F reset of U to an element of U would give a closed walk of length F. To end at m−1, the path from 0 must reduce after deleting cycles to the unique simple path of length m−1, again impossible. Any shorter reset could be padded to F. Thus d(U)≥L and Δ=1. This yields (n−1)²−M(n)≤3n−5. A positive linear lower bound on that gap remains open.
+
+\section*{4   Computer-assisted classification}
+
+\textbf{Finite classification.} Let M(n) maximize L subject to Δ=1. The qualifying sets at orders 2 and 3 are empty. For orders 4, 5, 6 and 7 the exhaustive values are 3, 10, 18 and 27, respectively. At order 4 there are 1,152 qualifying labelled machines: 720 of threshold 2 and 432 of threshold 3. At order 6 the count is 79,315,920, including 720 maximizers. States retain their labels; exchange of the two letters is counted once. The order-seven search fixes the lower-rank map up to conjugacy and scans larger singular ranks. Conjugation preserves distances; strict rank order fixes the letter labels. The archived run used 282 representatives and tested 82,432,140 candidate pairs after filtering. A maximizing pair, in state order starting with zero, is (5,3,5,4,1,0,0) and (1,6,0,4,3,2,1). The executable seven.js and its archived output accompany this paper.
+
+Completeness. The necessary rank inequalities leave only 2 ≤ rank(a) < rank(b) < n. If Qa is contained in Qb, monotonicity rules out the target. For every remaining a, state permutations generate its entire conjugacy class; b ranges over all admissible maps for a representative. Subset breadth-first search returns exact distances. A candidate qualifies precisely when d(Qa)=d(Qb)+1 with finite distances. Skipping d(Qa) below the best known threshold cannot discard a maximizer. The archive supplies the enumeration separately from the algebraic proofs.
+
+\clearpage
+\section*{5   What a local optimizer can miss}
+
+Shortest pair-merging words need not concatenate to a shortest reset word. In Roman's five-state machine [5], the three maps are (0,3,3,1,4), (0,2,1,3,4) and (1,0,2,4,3). Its threshold is 16. If each segment must be a shortest word for a pair in the current image, the best total is 17. Allowing one extra letter per segment restores 16 here. The separate five-state enumeration in the archive finds that the one-extra-letter strategy meets the square bound for every five-state alphabet. It can already exceed the true threshold at that order.
+
+These failures persist at larger orders. Replace each state by t phases. A distinguished permutation letter advances an unready phase; any other letter clears it. In the ready phase every letter executes its base action and clears the phase. From the full machine the first non-permutation-designated input clears all phases; an effective base step from phase zero costs t. The resulting families amplify the loss from greedy merging; a six-state base with ordinary and greedy costs 11 and 16 gives costs 11t+1 and 16t+1. The archived phase-construction proof gives the exact simulation, including segments that straddle the first phase reset.
+
+This example explains why the endpoint must travel with its cost. If the earliest attainable pair has a long remaining reset word, optimizing the time of first arrival alone can increase the total length.
+
+\textbf{Why the phase cost scales.} At phase zero, an effective action requires t−1 advances and one executing letter; any base letter has an encoding of exactly t physical letters. Thus a base pair at distance d has distance td on the zero layer. A permitted segment with slack h projects to at most d+floor(h/t) effective actions, and the final merge occurs on its last effective action. Conversely, encoding a permitted base segment realizes that bound. From the full set, initial copies of the distinguished permutation preserve the full set. The first other letter places the full base set on the zero layer (an unready layer retains every base state). It can be used as a one-step pair-merging segment. Cutting a segment immediately after that letter preserves its slack because d(p) is at most the prefix length plus d(p after the prefix). This proves the claimed scaling for ordinary and constrained distances.
+
+\section*{References}
+
+[1] M. V. Volkov. Synchronization of finite automata. Russian Mathematical Surveys 77 (2022), 819–891. doi:10.4213/rm10005.
+
+[2] I. Rystsov. Reset words for commutative and solvable automata. Theoretical Computer Science 172 (1997), 273–279. doi:10.1016/S0304-3975(96)00136-3.
+
+[3] M. Berlinkov and M. Szykuła. Algebraic synchronization criterion and computing reset words. arXiv:1412.8363.
+
+[4] D. Ananichev, V. Gusev and M. Volkov. Primitive digraphs with large exponents and slowly synchronizing automata. arXiv:1302.5793.
+
+[5] M. de Bondt, H. Don and H. Zantema. Slowly synchronizing automata with fixed alphabet size. arXiv:1609.06853.
+
+[6] E. Rodaro and R. Venturi. The hereditariness problem for the Černý conjecture. arXiv:2509.17992. See also their minimal-counterexample study, arXiv:2612.02285.
+
+\clearpage
+\section*{Appendix A   A certificate for three block profiles}
+
+Claim. Assume the square bound for all smaller synchronizing machines, over arbitrary finite alphabets. Each of the three profiles below then admits a reset of length at most 483. In a non-strongly-connected machine the sink estimate in Section 2 gives at most 442 for 1 to 21 outside states and at most 253 for 22. A proper congruence with a singleton block costs at most 21²+21=462: reset the quotient, then steer to that singleton. We can therefore assume strong connectivity and the absence of such a congruence.
+
+Write X,Y for the blocks of sizes k,s. A two-state synchronizing quotient has a constant letter, hence entry to either block costs at most two. Let f and g be crossing letters in the two directions, and F,G the respective maximum crossing ranks. Let P(j)=binom(k−j+2,2)+binom(s−j+2,2), for 2≤j≤k≤s. The following three deductions justify the numerical certificate.
+
+\textbf{Easy pairs.} If the maximum exit rank from a block of size u is r<u, at least u−r+1 pairs merge within two letters. Otherwise all two-step pairs are exactly the kernel pairs of a maximum-rank exit e, since any rank-r map merges at least u−r pairs. Every other exit, and every internal letter followed by e, has kernel refining that of e and rank at most r. Their kernels coincide. The kernel on this block, with singleton classes on the other, is then a forbidden congruence.
+
+\textbf{Discounted compression.} Choose K hard-to-avoid pairs in a block of size u, each mergeable in at most h steps, with K≤u−j+1. Before the last h sources of a shortest strict compression every source avoids these pairs. Its remaining suffix merges a pair not present in any earlier source. Such j-cliques avoiding K edges number at most binom(u−j+2,2)−K in a sequence with a fresh pair at every step. Thus the two-block cost is at most P(j) minus the sum of the two discounts plus h.
+
+Proof of the sequence bound. For j=2 count edges directly. For d=j−2≥1 put u points in general affine position on the real moment curve in dimension d. Give edge ij a row with vectors pᵢ−p\textsubscript{j} and p\textsubscript{j}−pᵢ in the endpoint coordinates. A j-clique supports a row dependence nonzero on every edge: use coefficients λᵢλ\textsubscript{j} from its unique affine dependence. Fresh edges make these dependences independent. The remaining edge matrix has rank at least du−binom(d+1,2). For the complete graph start with an affinely independent simplex and add vertices, each contributing d independent rows at its new coordinates. If edges are missing, remove an endpoint of a missing edge: the omission bound K≤u−d−1 persists, and restoring the point contributes at least d independent neighbour directions. Induction gives the rank claim. Subtracting this rank from binom(u,2)−K gives the asserted dimension bound.
+
+\textbf{Short returns.} The main return lemma with I=X gives physical cost c=26−F−G at order 23. Also fix π=fg on X of stable rank k−d. On Y the internal letters and all g u f, for internal X-words u of length at most d+1, form a synchronizing alphabet of cost at most d+3. To prove this, assume instead the invariant span Z of uniform minimum images as in Section 2. Let Wᵢ span all Zg u for |u|≤i. Up to i=d+1, Wᵢ f lies in Z. An idempotent power E of π has rank k−d; writing E=f(gf)\textsuperscript{v−1}g gives Wᵢ E inside W₀. Hence Wᵢ lies in W₀+ker E, admitting at most d dimension increases. A plateau gives closure under every internal X-letter, so all first returns preserve Z. A physical reset followed by re-entry to Y would give a unit row in Z, a contradiction.
+
+\clearpage
+\section*{Appendix A   Case deductions}
+
+\textbf{Profile (9,14).} Y has five one-step easy pairs. From rank seven the costs for j=2,…,7 are P(j)−4, summing to 463. Any X-return of length ≤14 and rank ≤7 suffices (total 479); a crossing of rank ≤7 yields one immediately. Otherwise all crossings have rank ≥8. If a two-step return fg or an internal X-letter is singular, it supplies an X easy pair at cost two, and Y has six two-step pairs. The tail from rank seven now costs 457. For an eight-set on X the cost-ten return alphabet compresses it: before meeting the designated easy pair there are at most binom(3,2)−1=2 sources on a shortest macro compression, by the sequence bound. Two more physical steps suffice when the pair appears. Total ≤2+2+22+457=483.
+
+Otherwise all fg and internal X-letters permute X. A shortest Y reset in the cost-three library has length ≤169 by induction. If at least 13 letters are internal to Y, the total is ≤2+3·169−26=483. Else sandwich its expansion between f and g to reset X. The positive Y-internal runs in its excursions have total length ≤12. If each has length ≤5, these excursions and X-internal letters already synchronize nine points at cost at most seven per letter, giving 2+7·64=450. If some run has length ≥6, at most seven positive excursions account for eight lost ranks: one has rank ≤7 on full X, since loss on a subset never exceeds loss on the full block. Its cost is ≤14, covered above.
+
+\textbf{Profile (10,13).} If some π has stable rank ≤8, its square reaches rank ≤8. Three one-step pairs in Y discount seven stages, giving 2+4+490−14=482. A permutation π gives cost three on Y, hence 434. Otherwise all π have rank and stable rank nine. For M=fg put I=XM. Use outward words empty and f, and returns M and gM, choosing maximal-rank crossings for the transport. If F=G=10 the ranks on both outward and return legs are nine. Thus H=5, a=1, b=3 and a nonpermutation letter on I costs at most ten. One X and four Y two-step pairs save three per stage; total 2+2+10+490−21=483. Otherwise both transport ranks on the Y legs are at least eight, so the cost is ≤12. If F≤9 select two X pairs and four Y pairs (gf has rank ≤9); if F=10 and G≤9 select one and five. The cost is 2+2+12+490−28=478.
+
+\textbf{Profile (11,12).} If some π has stable rank ≤8 its cube reaches rank eight or less. One X and two Y easy pairs give 2+6+476−7=477. Stable rank ≥10 gives cost ≤4 on Y. An internal Y-letter in a shortest macro reset saves three, yielding 2+4·121−3=483. With none, sandwich the expansion between f and g: X resets using internal letters and two-step returns only, costing ≤202. Otherwise every π has stable rank nine and its square reaches nine. When F=G=11 the X library costs four per step, giving 402. When F≤10 select two pairs in each block (gf has rank ≤10); when F=11 and G≤10 select one in X and three in Y. Total ≤2+4+492−16=482. All selected discounts respect K≤u−j+1. The raw tail sums 490, 476 and 492 sum P(j) through ranks 8, 8 and 9 for the respective profiles.
+
+\textbf{Concrete witness and scope.} For each listed k,s use states Xᵢ and Y\textsubscript{j} indexed from zero. Letter b maps Xᵢ to Yᵢ and Y\textsubscript{j} to X indexed by j modulo k. Letter a sends either state of index t to the X-state indexed by max(0,(t mod k)−1). A third letter cycles each block internally. This is a strongly connected machine with the specified congruence. Its explicit reset word is a repeated k−1 times: eight, nine or ten copies, respectively. These words test individual transition tables. The case deductions above certify the universal claim under the smaller-state hypothesis; renaming the alphabet alone precludes a single literal word common to all machines.
+
+\end{document}

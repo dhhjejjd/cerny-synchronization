@@ -1,0 +1,14 @@
+Q [0, 1, 2, 3, 4, 5] 18 bbbabbaabbbabbabbb
+Qa [0, 1, 2, 4] 18 bbbabbaabbbabbabbb
+earliest pair (10, 8, [3, 5], 'bbbabbabbb') optimal pairs [(10, 8, [3, 5], 'bbbabbabbb'), (11, 7, [0, 3], 'bbbabbaabbb'), (11, 7, [0, 1], 'bbbabbabbba'), (12, 6, [1, 4], 'bbbabbaabbba'), (13, 5, [2, 4], 'bbbabbaabbbab'), (14, 4, [2, 3], 'bbbabbaabbbabb'), (15, 3, [1, 2], 'bbbabbaabbbabba'), (16, 2, [3, 4], 'bbbabbaabbbabbab'), (17, 1, [2, 5], 'bbbabbaabbbabbabb')]
+Qb [0, 2, 3, 4, 5] 17 bbabbaabbbabbabbb
+distance certificate, masks 1..2^n-1 [0, 0, 7, 0, 6, 3, 10, 0, 7, 1, 7, 4, 12, 4, 12, 0, 7, 6, 14, 5, 13, 11, 18, 2, 9, 6, 14, 10, 17, 11, 18, 0, 8, 3, 10, 1, 8, 3, 10, 8, 15, 8, 15, 9, 16, 9, 16, 1, 8, 8, 15, 5, 13, 11, 18, 8, 15, 8, 15, 10, 17, 11, 18]
+Q [0, 1, 2, 3, 4, 5, 6] 27 bbbaababbbaabaaabbbbaababbb
+Qa [0, 1, 3, 4, 5] 27 bbbaababbbaabaaabbbbaababbb
+earliest pair (17, 10, [1, 3], 'bbbaababbbaababbb') optimal pairs [(17, 10, [1, 3], 'bbbaababbbaababbb'), (18, 9, [3, 4], 'bbbaababbbaababbba'), (18, 9, [4, 6], 'bbbaababbbaababbbb'), (19, 8, [1, 4], 'bbbaababbbaabaaabbb'), (19, 8, [0, 1], 'bbbaababbbaababbbba'), (20, 7, [3, 6], 'bbbaababbbaabaaabbbb'), (20, 7, [3, 5], 'bbbaababbbaababbbbaa'), (21, 6, [0, 4], 'bbbaababbbaabaaabbbba'), (21, 6, [2, 4], 'bbbaababbbaababbbbaab'), (22, 5, [1, 5], 'bbbaababbbaabaaabbbbaa'), (23, 4, [2, 6], 'bbbaababbbaabaaabbbbaab'), (24, 3, [0, 5], 'bbbaababbbaabaaabbbbaaba'), (25, 2, [1, 2], 'bbbaababbbaabaaabbbbaabab'), (26, 1, [0, 6], 'bbbaababbbaabaaabbbbaababb')]
+Qb [0, 1, 2, 3, 4, 6] 26 bbaababbbaabaaabbbbaababbb
+distance certificate, masks 1..2^n-1 [0, 0, 8, 0, 1, 2, 8, 0, 9, 10, 17, 7, 9, 12, 17, 0, 6, 8, 15, 6, 6, 10, 15, 9, 16, 17, 23, 16, 16, 19, 23, 0, 3, 5, 12, 2, 4, 5, 12, 7, 11, 14, 21, 7, 14, 14, 21, 8, 13, 15, 20, 10, 13, 15, 20, 16, 20, 22, 27, 17, 21, 22, 27, 0, 1, 10, 11, 4, 4, 12, 12, 7, 9, 17, 19, 14, 14, 19, 19, 9, 11, 18, 18, 13, 13, 20, 20, 16, 18, 24, 25, 21, 21, 26, 26, 1, 3, 10, 12, 4, 4, 12, 12, 7, 11, 17, 21, 14, 14, 21, 21, 9, 13, 18, 20, 13, 13, 20, 20, 16, 20, 24, 27, 21, 21, 27, 27]
+exhaustive 2 7 1 earliest-pair counterexample None
+exhaustive 3 279 4 earliest-pair counterexample None
+exhaustive 4 25792 9 earliest-pair counterexample ((0, 0, 0, 3), (0, 0, 1, 2), [0, 1, 2, 3], 1, 3, 2, [(1, 2, [0, 3]), (2, 1, [0, 2]), (2, 0, [0]), (2, 1, [0, 1])])
+delta-one earliest-pair failure 120 (4, 0, 2, 2, 0) (0, 3, 4, 0, 1) 4 [(2, 3, [0, 4], 'ba'), (3, 1, [0, 3], 'bbb'), (3, 2, [0, 1], 'bab'), (4, 0, [0], 'bbbb'), (4, 2, [2, 4], 'bbba'), (5, 0, [4], 'bbbba'), (5, 1, [1, 4], 'bbbab'), (5, 3, [0, 2], 'bbbaa'), (6, 0, [1], 'bbbbab'), (6, 2, [1, 3], 'bbbabb'), (7, 0, [3], 'bbbbabb'), (8, 0, [2], 'bbbbabba')]

@@ -1,0 +1,98 @@
+\documentclass[11pt]{article}
+\usepackage{fontspec,graphicx,geometry}
+\setmainfont{Times New Roman}
+\geometry{margin=23mm}
+\begin{document}
+\section*{Four-Cycle Counts and Bipartite Bounds for Reset Words}
+
+\section*{Abstract}
+
+We bound the cost of compressing a state set by counting four-cycles on hard pairs. For n ≥ 196, any violation of the Černý bound requires more than \(n^{3/2}\)/20 such cycles at merging budget n. A second argument gives sharp thresholds for machines preserving a connected spanning bipartite graph and for strongly connected machines preserving a spanning complete bipartite graph. Both bounds and their extremal examples admit analytic proofs.
+
+\section*{1   Where can a long reset word spend its letters?}
+
+A machine starts with n possible states. A common input word removes uncertainty until only one state is possible. The expensive part might be shrinking a large set, or it might be merging its last two states. We link the two costs: whenever a large set remains expensive to shrink, four of its states certify several hard pairings at once.
+
+Throughout, the alphabet is finite, the action is deterministic and complete, and a reset word exists. Words act on the right. The Černý conjecture asks whether the shortest reset word has length at most (n−1)². Our density theorem filters out machines with few hard four-cycles. The invariant-graph theorem excludes machines preserving a connected spanning bipartite graph, even when it has many cycles. Neither condition is imposed on an arbitrary automaton.
+
+\begin{center}\begin{tabular}{lp{.68\linewidth}}Symbol & Meaning\\
+Q, n, L & State set, its size, and the shortest reset length\\
+d(S), H\textsubscript{h} & Reset distance of S; pairs with distance greater than h\\
+E, T, C & Edge, triangle and unoriented four-cycle counts in H\textsubscript{h}\\
+P\textsubscript{j}, U\textsubscript{h} & Rank-j compression bound; sum of min(h,P\textsubscript{j}) over ranks\\
+B, Vᵢ & Saving n(n−1)−Uₙ; row span through depth i\\\end{tabular}\end{center}
+\textbf{Proof roadmap.} A shortest compression gives a pair absent from earlier source sets. Add two further vertices to charge three fresh cycles (Fig. 1). Sum these charges by rank, bound the edge count by common neighbours, and compare with the cheap early ranks (Theorems 1–2). For invariant graphs, a sign vector supplies a separate dimension bound (Fig. 2 and Theorems 3–4).
+
+\clearpage
+\section*{2   Counting hard configurations along a compression path}
+
+For an integer h ≥ 0 let H\textsubscript{h} have an edge xy when d(\{x,y\}) > h. Write E, T and C for its numbers of edges, triangles and unoriented simple four-cycles. Chords are permitted: a complete graph on four vertices contributes three cycles. Put P\textsubscript{j} = binom(n−j+2,2), and let U\textsubscript{h} be the sum of min(h,P\textsubscript{j}) over j = 2,…,n. We use the Frankl–Pin bound P\textsubscript{j} on the shortest strict compression of a specified j-set [1, Eq. (7)].
+
+Theorem 1. For every synchronizing automaton, L ≤ U\textsubscript{h} + E + T + 2C/3 ≤ U\textsubscript{h} + 4(E+C)/3.
+
+Proof. Start at any j-set and follow a shortest word that strictly reduces its cardinality. If its length is ℓ, the ℓ source sets all have size j. Whenever the remaining suffix has length greater than h, the source set is a clique of H\textsubscript{h}, since an easy pair would give a shorter compression. At each such source choose a pair merged by the remaining suffix. No earlier source contains both endpoints: applying that same suffix earlier would already compress the starting set.
+
+For j=2 these early sources use at most E edges, and for j=3 at most T triangles. For j≥4 adjoin any two other source vertices to the chosen pair. Each choice gives three four-cycles. None was counted at an earlier source, since using all four vertices requires both endpoints of the chosen pair. In particular this argument also counts the cycle in which the chosen pair is a diagonal. The excess over h is at most C/[3 binom(j−2,2)].
+
+\begin{center}\includegraphics[width=.9\linewidth]{figure1.pdf}\par\small Figure 1. Three four-cycles on one hard quadruple. The chosen pair x,y (upper vertices) belongs to no earlier source together. Even the right-hand cycle, in which x,y form a diagonal, is fresh.\end{center}
+At each rank take the smaller of the resulting bound and P\textsubscript{j}. Continue from the actual endpoint of the compression; a skipped rank costs nothing. The inequality min(P,h+x) ≤ min(P,h)+x and the telescoping sum of 1/binom(u,2) over u≥2, which equals 2, give the first bound. This summation allows the same cycle to occur at different ranks.
+
+Let t\textsubscript{uv} count common neighbours. Summing binom(t\textsubscript{uv},2) over all unordered pairs counts each four-cycle twice, once per diagonal. Also 3T is the sum of t\textsubscript{uv} over edges. Since t ≤ 1+binom(t,2) for every nonnegative integer t, we obtain 3T ≤ E+2C. Substitution proves the second bound. □
+
+The use of the shortest word is local to a single rank. We make no claim that concatenating shortest compressions yields a shortest reset word.
+
+\clearpage
+\section*{3   A necessary four-cycle density}
+
+Theorem 2. If n ≥ 106 and Hₙ contains no four-cycle, then L ≤ (n−1)². If n ≥ 196 and L > (n−1)², then Hₙ contains more than \(n^{3/2}\)/20 four-cycles.
+
+Proof. Put d̄ = 2E/n. Counting length-two paths by their middle vertex and using the sum of squares inequality gives n d̄(d̄−1)/2 ≤ Σ binom(deg(v),2) = Σ t\textsubscript{uv} ≤ binom(n,2)+2C. Solving the quadratic and bounding the square root by its tangent at 4n gives
+
+E ≤ (n/4)(1 + √(4n−3+16C/n)) ≤ \(n^{3/2}\)/2 + n/4 + C/√n.
+
+The saving B = n(n−1)−Uₙ at rank j=n−i is the positive part of n−(i+1)(i+2)/2. Since (i+1)(i+2) ≤ (i+3/2)², summing the decreasing function (n−x²/2)₊ at points x=i+3/2 dominates its integral from 3/2 to √(2n). For n≥8 all its positive summands occur at valid ranks. Hence
+
+B ≥ (2√2/3)\(n^{3/2}\) − 3n/2 + 9/16.
+
+Theorem 1 fits the square budget if B ≥ 4(E+C)/3+n−1. When C=0 it suffices that [2(√2−1)/3]√n ≥ 17/6, which holds from n=106. When C ≤ \(n^{3/2}\)/20 the extra cost 4(E+C)/3 is at most (11/15)\(n^{3/2}\)+2n/5. The remaining margin is at least (2√2/3−11/15)\(n^{3/2}\)−29n/10+25/16, positive for √n≥14. □
+
+For any fixed α < (√2−1)/2, sufficiently large counterexamples must have C > α\(n^{3/2}\). More generally the same conclusion for H\textsubscript{h}, with h=n+floor(c√n) and c≥0, follows if c+4α/3 < 2(√2−1)/3: the baseline increases by at most c\(n^{3/2}\), while its early-rank saving can only increase.
+
+\textbf{What the density filter detects.} In the classical Černý automaton the letter b adds one modulo n, and a moves 0 to 1 and fixes every other state. In at most n letters each individual trajectory can undergo at most one effective a, since two such occurrences require at least n−1 intervening copies of b. Two distinct starting points that coalesce must therefore be cyclic neighbours. Conversely any neighbouring pair merges after at most n−1 rotations and one a. Thus Hₙ is the complement of a cycle. It has order n⁴ four-cycles, although the machine attains the conjectured square bound [1]. Dense hard graphs alone cannot certify a counterexample.
+
+\clearpage
+\section*{4   Invariant graphs and prescribed subsets}
+
+Theorem 3. Suppose each letter sends edges of a connected bipartite graph on Q to edges or singletons. Every specified connected j-set, j≥2, can be strictly compressed within n−j+1 letters. The largest reset threshold in this class is binom(n,2).
+
+Proof. Assign the two parts signs +1 and −1, forming a column σ. For a spanning tree on the specified set take the unsigned edge rows eₓ+eᵧ. They are independent: in a dependence the leaf coordinate forces its incident coefficient to vanish, and the argument repeats. Write Vᵢ for the span of all images of these rows under words of length at most i, acting by deterministic transition matrices. As long as no word of that length compresses the set, every row is still an edge row, so Vᵢ lies in the hyperplane annihilating σ.
+
+If two successive spaces coincide, the earlier space is invariant under every letter. A reset word then sends a tree row to 2e_z in this space, impossible in the hyperplane. Starting from dimension j−1, the dimension therefore cannot grow for n−j+1 steps without compression. Images of connected sets remain connected because paths map to walks with possible repetitions. Summing the costs proves the upper bound.
+
+For equality use Rystsov's sink automaton [1, Prop. 3.3 and Fig. 18; 2]. Its star has centre 0. One letter sends leaf 1 to 0; other letters interchange consecutive leaves i and i+1. Unspecified states are fixed. For a current image the sum of its indices drops by at most one per letter. It starts at binom(n,2) and must end at zero. Moving the leftmost occupied leaf to 1 and then deleting it achieves one unit per step. The example is already a complete bipartite graph. □
+
+\textbf{Directed extension.} On a preserved digraph suppose b weak components admit labels modulo a fixed h≥2 that increase by one on every arc. If a reset word can end in any one of those components, a weakly connected j-set compresses within n−b−j+2 steps. Indeed, take a primitive hth root λ and rows eᵧ−λeₓ for arcs x→y. Each labelled component contributes an independent annihilating column taking the value λ raised to the vertex label there and zero elsewhere. The edge-row span has dimension at most n−b. A tree supplies j−1 independent initial rows; the prescribed reset endpoint gives a row (1−λ)e_z outside that span. The preceding growth argument applies.
+
+\begin{center}\includegraphics[width=.9\linewidth]{figure2.pdf}\par\small Figure 2. Dimension argument (schematic). Tree rows start in dimension j−1. Until compression they remain in the sign hyperplane. A plateau would keep every successor there, including the impossible reset row.\end{center}
+\clearpage
+\section*{5   The strongly connected complete bipartite case}
+
+Theorem 4. For strongly connected machines preserving a complete bipartite graph the reset threshold is at most n+1. For every n≥6 a binary machine attains equality.
+
+Proof of the bound. A letter of rank two sends the connected graph to an edge; Theorem 3 then gives a total of at most n. A constant letter suffices on its own. Assume all letters have rank at least three. Starting from an edge, a reset word eventually collapses an edge by some letter a, to a vertex c. Every input is adjacent to one of its endpoints, so Qa lies in the closed neighbourhood N[c]. Choose two different image vertices other than c. They lie on the same side, and their preimages must lie on the same side. Every vertex of the opposite input side B therefore maps to c: within N[c] only c is adjacent or equal to both chosen images. One endpoint d of the collapsed input edge lies outside B, so a maps N[d], consisting of B and d, to c. A word w of length at most n−1 takes c to d. Then awa resets, since the image of N[c] under w lies in N[d].
+
+\textbf{Even order.} Let n=2m≥6, with b the cyclic shift, and let a send all even states and n−1 to 0 while fixing the remaining odd states. Parity gives the two parts. The word consisting of a, n−1 rotations and a resets. An optimal word begins and ends with a, since b is a permutation. After the first a the image contains 0 and m−1 odd states. A run of t rotations followed by a with even t translates the odd survivors, removing at most one. With odd t it replaces them by the sole odd residue t modulo n, unless that residue is n−1 and is removed. After the last odd run, its rotations and all subsequent rotations must together number at least n−1 to remove that residue. If every run is even, the initial survivor 1 requires at least n−2 rotations, and deleting m−1≥2 survivors requires at least two further letters a. Both cases cost at least n+1.
+
+\textbf{Odd order.} Put d=n−1 for odd n≥7. Letter b maps 0 to 1 and cycles 1,…,d. Letter a maps all odd states and d to 0, maps 0 to 1, and sends each positive even i<d to i−1. These maps preserve cross-part edges up to collapse. The b-cycle reaches 0 via a and is reached from 0 via b, proving strong connectivity. The word consisting of a, d copies of b and a resets. After any initial run of b and the first a the image includes 0,1,3 (use the inputs 1,2,4). Track 0 and 1. They stay across the partition until their merger, which requires the even endpoint to reach d before reading a. An index increases by at most one per step. Reaching d in d−1 steps is possible only from 1 by applying b throughout. But these steps send 3 to 2, which the final a sends to 1 while d goes to 0. Thus at least d+1 steps follow the first a, giving n+1 in all. □
+
+\section*{Discussion}
+
+The four-cycle lower bound concerns a total count. It does not force a prescribed minimum degree, and it does not bound the size of a counterexample search space. The classical critical family passes the filter. A sharper test would have to control which hard quadruples can recur at successive ranks along one trajectory.
+
+\section*{References}
+
+[1] M. V. Volkov. Synchronization of finite automata. Russian Mathematical Surveys 77 (2022), 819–891. doi:10.4213/rm10005.
+
+[2] I. Rystsov. Reset words for commutative and solvable automata. Theoretical Computer Science 172 (1997), 273–279. doi:10.1016/S0304-3975(96)00136-3.
+
+\end{document}

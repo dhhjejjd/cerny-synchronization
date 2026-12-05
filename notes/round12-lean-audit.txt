@@ -1,0 +1,26 @@
+Lean toolchain leanprover/lean4:v4.33.1
+All three source files imported Std only and exited with code 0.
+
+'Cerny.private_pair' depends on axioms: [propext, Quot.sound]
+'Cerny.hard_clique' depends on axioms: [propext, Quot.sound]
+'Cerny.from_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.exact_bottleneck' depends on axioms: [propext, Quot.sound]
+'Cerny.square_of_pair_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Cerny.Block.shared_pair' does not depend on any axioms
+'Cerny.Block.uniform_image' depends on axioms: [propext, Quot.sound]
+'Cerny.Block.transported_language' depends on axioms: [propext, Quot.sound]
+'Cerny.Block.kill_cardinality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Block.connected_kill' does not depend on any axioms
+'Cerny.Block.connected_after_prefix' does not depend on any axioms
+
+'Cerny.EdgeBudget.outside_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.exact_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.exact_from_state_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.short_family_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.connected_support_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.connected_graph_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.price_square' depends on axioms: [propext, Quot.sound]
+'Cerny.EdgeBudget.price_square_sparse' depends on axioms: [propext, Quot.sound]
+'Cerny.EdgeBudget.connected_graph_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.language_quotient_reset' depends on axioms: [propext, Classical.choice, Quot.sound]

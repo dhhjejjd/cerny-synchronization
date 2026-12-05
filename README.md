@@ -1,0 +1,10 @@
+# Reset thresholds of synchronizing automata
+
+These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
+
+* [Two reflections in semiprime degree](notes/semiprime-reflections.md) proves the square bound for a natural dihedral action with arbitrary additional letters.
+* [Rooted inverse images](notes/round14-proof.txt) gives a sharp square bound and an equality classification under additional hypotheses. The [canonical Lean theorem](notes/round14Automaton.lean) covers the rooted square bound.
+* [Splits and rank deficiency](notes/round13-proof.txt) and [former-rank images](notes/round15-former-bridge.txt) give intermediate bounds.
+* [Manuscripts](papers/) collect results on hard pairs, congruences and first-letter constraints. The [notes and supporting programs](notes/) retain the original numbering so that proofs and certificates can be cross-referenced. Finite-search counts have the scope stated in their respective notes.
+
+To rerun the rooted checker use `python notes/round14-check.py --regression`. With Lean 4.33.1 and elan installed, run `./notes/round14-verify.ps1` in PowerShell. See each proof for references and the exact hypotheses.

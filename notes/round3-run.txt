@@ -1,0 +1,13 @@
+请在本目录运行。Python 3.10+，仅标准库。七元独立实现另用 Node。
+python r3_deletion_test.py
+python r3_e.py
+python r3_delete_profiles.py
+python r3_master.py
+python r3_c.py
+python r3_greedy.py
+python r3_certificate.py
+python r3_delays.py
+python block_budgets.py
+node check_seven_profile.js
+
+阅读顺序为 round3-proof.txt、ledger.tsv、r3_delete_profiles.txt。前轮证明在 round2-proof.txt、return-kernel-proof.txt 和 research-notes.txt。r3_a、r3_stable_check、r3_master 和 r3_multi_exit 保留中间预算；最终的八元排除使用 round3-proof.txt 第二节的手算。r3_certificate.json 是四态局部规则反例的证书。r3_delays_results.jsonl 含六台延迟合并机器的表、同步词和两个 BFS 的结果。各枚举口径见对应程序。

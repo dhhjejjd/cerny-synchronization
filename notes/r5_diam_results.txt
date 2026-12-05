@@ -1,0 +1,4 @@
+cut=1 group=40320 first_reps=22 pair_reps=43206 coverage=1625702400 max=33 above40=0
+cut=2 group=10080 first_reps=30 pair_reps=22316 coverage=101606400 max=32 above40=0
+cut=3 group=4320 first_reps=33 pair_reps=9911 coverage=18662400 max=28 above40=0
+cut=4 group=2880 first_reps=35 pair_reps=6923 coverage=8294400 max=38 above40=0

@@ -1,0 +1,60 @@
+Two-sided rank reduction by affine dimension and partition refinement
+
+Let A be finite, complete, deterministic and synchronizing on n states Q.
+Words act on the right. Fix two nonempty finite families U,V of words,
+all of the same rank r>=2. Write s,t for their respective length maxima.
+For x in U write S_x=Qx. For y in V let K_y be its fibre partition.
+
+Affine bridge theorem. Put a=affdim{1_Sx:x in U} in real n-space and let b
+be the linear rank of all indicators 1_B over B in K_y, y in V.
+Some xzy (x in U, y in V) has rank <r and length at most
+s+t+max(0,n-b-a+1).
+
+Proof. The r tokens initially filling S_x are distinct. Under the middle
+word z allow collisions and keep multiplicities. The multiplicity row is
+1_Sx M_z, where each letter matrix has one 1 per row, at the destination.
+After y the number of tokens at the output corresponding to B is exactly
+the row sum over B. Thus xzy has rank r precisely when the r nonnegative
+integer counts, one for each of the r blocks of K_y, are all one.
+If some xy already drops rank there is nothing to prove. Otherwise the
+affine subspace H defined by all equations row(B)=1 is nonempty, has
+dimension n-b by rank-nullity, and contains the initial rows. Let W_j
+be the affine span of the token rows with |z|<=j over all starting rows.
+If W_j=W_(j+1), multiplying any element of W_j by a letter still gives
+an element of W_j, by linearity and the definition of affine span.
+Such a plateau while W_j lies in H is impossible, since a reset word maps
+each starting row to r copies of a single token, which violates H.
+Dimensions increase by at least one at each step that stays in H. At
+step n-b-a+1 a row must leave H; otherwise its affine span has dimension
+greater than dim H. The violating block identifies y, proving the result.
+
+Exchange bridge theorem. On Q join p to q if two prefix images have
+the form C union {p} and C union {q} with p,q distinct outside C. Let c
+be the number of connected components, including isolates, and assume
+c<n. Let d be the number of classes of the common refinement P_0 of all
+kernel partitions K_y. Put h=max(0,c-d+1).
+Either some xzy with |z|<=h has rank <r, or a nontrivial proper congruence
+contains every exchange edge and refines P_0. This implication holds
+even without synchronization.
+
+Proof. Define P_j by equality of all outputs under zy for |z|<=j and
+y in V. The next partition is the common refinement of P_j and its
+pullbacks under each letter, by stripping the first letter. A stationary
+step therefore gives a right congruence. Suppose no tested word drops
+rank. Each exchanged source image maps to r distinct elements among
+the r outputs of y. On the common r-1 states their images are distinct.
+Consequently pzy and qzy both equal the one remaining output of y.
+Thus every exchange edge is inside a P_h class, and P_h has at most c
+classes. If d>c this already contradicts the assumption. Otherwise
+h=c-d+1, so the h successive refinements cannot all be strict or they
+would produce at least d+h=c+1 classes. A stationary partition P_j
+thus supplies the congruence. It has at least d>=r>=2 classes; it merges
+the two endpoints of an edge, so it is proper and nontrivial.
+
+In particular in a congruence-simple machine the bound s+t+h suffices.
+The parameter d counts distinct signatures; it may exceed b. Prefix
+families without even one exchange edge are not covered by this second
+theorem. The two length maxima are both charged; iterating these results
+alone gives no square bound. The independent-rows idea is standard
+linear-algebraic synchronization theory and refinement is classical
+DFA minimization; no priority claim is made for either method.

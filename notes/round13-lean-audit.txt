@@ -1,0 +1,35 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Cerny.EdgeBudget.outside_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.exact_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.exact_from_state_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.short_family_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.connected_support_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.connected_graph_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.price_square' depends on axioms: [propext, Quot.sound]
+'Cerny.EdgeBudget.price_square_sparse' depends on axioms: [propext, Quot.sound]
+'Cerny.EdgeBudget.connected_graph_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.EdgeBudget.language_quotient_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked round12EdgeBudget
+'Cerny.Splits.deletion_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Splits.laminar_after_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Splits.laminar_from_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Splits.many_deletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked round13Splits
+'Cerny.Pullback.prepend_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Pullback.outside_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Pullback.split_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Pullback.split_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Pullback.root_side_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Pullback.compatible_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Pullback.compatible_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked round13Prepend
+'Cerny.Shore.linear_to_shore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Shore.singleton_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Shore.compatible_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked round13Shore
+'Cerny.TripleColumns.distinguish_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked round13Columns
+'Cerny.Packing.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Packing.orbit_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Packing.anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked round13Packing

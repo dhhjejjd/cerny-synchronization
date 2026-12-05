@@ -1,0 +1,22 @@
+(8, 15) old 6 new 6 uncovered return ranks [8] extra pairs 2
+(8, 16) old 25 new 25 uncovered return ranks [7, 8] extra pairs 5
+(8, 17) old 42 new 42 uncovered return ranks [7, 8] extra pairs 9
+(8, 18) old 56 new 56 uncovered return ranks [7, 8] extra pairs 13
+(8, 19) old 72 new 72 uncovered return ranks [7, 8] extra pairs 17
+(8, 20) old 90 new 90 uncovered return ranks [7, 8] extra pairs 23
+(8, 21) old 110 new 110 uncovered return ranks [7, 8] extra pairs 28
+(8, 22) old 132 new 132 uncovered return ranks [7, 8] extra pairs 33
+(8, 23) old 156 new 156 uncovered return ranks [7, 8] extra pairs 39
+(8, 24) old 182 new 182 uncovered return ranks [7, 8] extra pairs 46
+(8, 25) old 206 new 206 uncovered return ranks [7, 8] extra pairs 52
+(8, 26) old 232 new 232 uncovered return ranks [7, 8] extra pairs 58
+(8, 27) old 218 new 218 uncovered return ranks [8] extra pairs 65
+(8, 28) old 198 new 198 uncovered return ranks [8] extra pairs 73
+(8, 29) old 176 new 176 uncovered return ranks [8] extra pairs 81
+(8, 30) old 152 new 152 uncovered return ranks [8] extra pairs 89
+(8, 31) old 126 new 126 uncovered return ranks [8] extra pairs 98
+(8, 32) old 98 new 98 uncovered return ranks [8] extra pairs 108
+(8, 33) old 68 new 68 uncovered return ranks [8] extra pairs 117
+(8, 34) old 36 new 36 uncovered return ranks [8] extra pairs 126
+(8, 35) old 2 new 2 uncovered return ranks [8] extra pairs 136
+profiles 138

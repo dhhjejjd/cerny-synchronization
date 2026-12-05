@@ -1,0 +1,2 @@
+labelled profiles 120 largest number of legal maps 7
+distinct labelled alphabets 1344 hist (L,G) [((8, 8), 768), ((9, 9), 576)]

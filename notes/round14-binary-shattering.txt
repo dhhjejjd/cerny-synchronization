@@ -1,0 +1,39 @@
+A binary obstruction arbitrarily close to the square bound
+For fixed d>=4 concatenate all binary words of length d to make a circular
+string of length K=d*2^d. Take N>=3K+2. On a core of N points use R:i->i+1
+mod N and f changing only 0 to 1. On a disjoint K-cycle of coding states
+let R rotate one position, and let f send a coding state to core point 1
+if its bit is 1 and to core point 2 otherwise. The first f puts the entire
+automaton onto the same image as the core. Hence the core's shortest word
+starting with f resets the extension as well. The core is closed.
+
+For completeness its unique shortest word is (f R^(N-1))^(N-2) f.
+In reverse, start from a singleton target in the core. Every nonempty
+proper shore reached is an oriented cyclic interval. Pullback under R
+shifts both endpoints backwards. Pullback under f changes membership of
+0 to membership of 1: growth is possible only with left endpoint 1,
+giving new left endpoint 0 (unless full); shrinkage deletes right endpoint
+0 without moving the left endpoint (unless empty, which cannot succeed).
+No change also costs a step. Between every two consecutive growths at least
+N-1 rotations are necessary. Reaching full size costs at least N-1 growths
+and (N-2)(N-1) rotations. Equality forces the initial target 1, no
+shrinkages or wasted letters, and exactly N-1 rotations between growths.
+The displayed word meets all these conditions and reaches full size, so
+it is the unique shortest reset word of the core and of the extension.
+
+Along its inverse trajectory the shores for suffixes R^j f, 0<=j<=N-1,
+restrict to rotating pairs {0,1}-j on the core and shifted strings on
+the coding cycle. For a coding anchor choose any d consecutive coding
+states containing it. Each d-bit pattern occurs; even fixing the bit at
+the anchor leaves all d-1 other bits free. For a core anchor at most two
+j's put it inside the core pair. Every d-bit pattern on any fixed coding
+window occurs at least three times in the tested range of j, since the
+cycle length is K and N>=3K. Thus even requiring this anchor to be outside
+leaves all patterns. Every anchor exhibits shattering on the unique
+trajectory. Unlike the guard construction the core here is a proper
+sink. On n=N+K states the threshold is (N-1)^2, whose ratio to (n-1)^2
+tends to one with N for each fixed d. One can also take d unbounded and
+K=o(N). No completeness search or uniqueness assertion from a
+classification is used.
+
+Explicit deficit and unbounded dimension. The square deficit is exactly (n-1)^2-(N-1)^2=K(2N+K-2), at most 2nK. For every integer d>=4, choosing N=K^2 yields N>=3K+2, a relative deficit at most 2nK/(n-1)^2 tending to zero as d grows, and a shattered set of size at least d-1 at every anchor. In fact K=d 2^d, so along this sequence d is of order log n. The intended forward word starts with f and ends with f; its reverse has the identical letter sequence.

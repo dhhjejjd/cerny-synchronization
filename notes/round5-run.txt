@@ -1,0 +1,25 @@
+在解压目录运行。本包内含本轮源码、已执行输出及调用的前轮引理。
+证明入口 round5-proof.txt；台账 ledger.tsv。
+Python 3.10+ 标准库：
+python r5_profiles.py 5
+python r5_verify_all5.py
+python r5_two_step.py
+python r5_easy_pairs.py
+python r5_budget_audit.py
+python r5_glue.py
+python r5_modes.py
+python r5_diam_audit.py
+python r5_g1_witnesses.py
+node r5_g1.js 5
+node r5_g1.js 6
+
+有 MSVC 的 x64 Native Tools 命令行：
+cl /nologo /O2 /EHsc /std:c++17 r5_diam.cpp
+r5_diam.exe
+cl /nologo /O2 /EHsc /std:c++17 r5_diam22.cpp
+r5_diam22.exe
+
+支持 C++17 的其他环境也可用 c++ -O2 -std=c++17 r5_diam.cpp -o r5_diam 并运行。
+r5_diam.cpp 为权1、2的完整计算。r5_diam22.cpp 检查第二套计费并输出极值代表。
+r5_orbit_search.js 只用于前期固定种子抽样；完整直径结论来自 C++ 共轭枚举。
+r5_verify_all5.txt 最后六行给出六个同构类的规范转移表、真实最短词、G0和G1。

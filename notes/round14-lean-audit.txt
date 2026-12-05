@@ -1,0 +1,15 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Cerny.Factors.separating_reset' depends on axioms: [propext, Quot.sound]
+Checked round14Factors
+'Cerny.Sauer.sauer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Sauer.vc_two_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Sauer.rooted_path_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Sauer.concrete_padding_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Paths.shortest_nodup' depends on axioms: [propext, Quot.sound]
+'Cerny.Sauer.shortest_path_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Sauer.shortest_path_square_any_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Sauer.multisource_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked round14Sauer
+'Cerny.Automaton.reset_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cerny.Automaton.canonical_reset_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked round14Automaton
