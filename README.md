@@ -3,6 +3,7 @@
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
 * [Periodic indegree imbalances](notes/periodic.md) gives a divisibility criterion in arbitrary degree under the two-reflection hypotheses.
+* [Component cancellation](notes/component-pairs.md) proves completion for components covered by two vertices and gives an overlap test.
 * [Bridge constraints](notes/bridge-pairs.md) extends fixed pair completion to graphs with vertex-disjoint cycles via a weighted cut identity.
 * [Chronological exclusion and even cycles](notes/chronological-pairs.md) proves fixed pair completion for pseudoforests and bounds nullity by a vertex deletion number.
 * [Completing the forced pairs](notes/ordered-completion.md) proves simultaneous independence with all default pairs and reduces ordered relations to one scalar per state.
