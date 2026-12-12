@@ -3,6 +3,7 @@
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
 * [Periodic indegree imbalances](notes/periodic.md) gives a divisibility criterion in arbitrary degree under the two-reflection hypotheses.
+* [Projected triangles](notes/triangle-anchors.md) extends reversal to a class of arbitrary partitions and gives a six-state shortest-word obstruction for tracked pairs.
 * [Opposite orders](notes/opposite-orders.md) proves a reversal theorem for separated two-block pairs and sharpens the weighted row bound by averaging.
 * [Weighted row ranks](notes/row-slots.md) gives a joint matching test for all cuts and proves its sharpness on classical words.
 * [Latest starting vertices](notes/latest-start.md) gives a degree obstruction and a computer-assisted rank bound for chronological completion through a seven-state check.
