@@ -3,7 +3,8 @@
 Call certify(offset1, offset2, letters, index=0). Reflections are implicit.
 The remaining letters are sequences of images starting at state zero.
 Only the selected letter must have two double and two missing outputs.
-An inconclusive result is not a counterexample. No external packages.
+The last two return fields are surviving vertices and edges. Use refine=False
+to inspect the original graph. An inconclusive result is not a counterexample. No external packages.
 """
 from collections import Counter, deque
 from itertools import combinations
@@ -52,6 +53,43 @@ def long_cycle(V,edges):
                     seen.add(b)
     return False
 
+def four_cycle(V,edges):
+    # A pair of distinct common neighbours is equivalent to a four-cycle.
+    adj={v:set() for v in V}
+    for u,v in edges:
+        adj[u].add(v)
+        adj[v].add(u)
+    for u,v in combinations(V,2):
+        common=adj[u]&adj[v]
+        if len(common)>=2:
+            x,y=sorted(common)[:2]
+            return (u,x,v,y)
+    return None
+
+def refine_two(letters,m,l,V,E):
+    # One round of the period-bound refinement. An empty graph
+    # returned here certifies synchronization without a separate test.
+    n=len(letters[0])
+    g=gcd(m,l)
+    t=1
+    for p in V:
+        r=p
+        while (m%(r*p)==0 or l%(r*p)==0) and all(grid_label(h,r*p,m,l,g) for h in letters):
+            r*=p
+        t*=r
+    a,b=gcd(t,m),gcd(t,l)
+    budget=m+l-g-(a+b-gcd(a,b))+1
+    if budget<2: return V,E
+    # A reflection acting first permutes grid coordinates; acting
+    # last it simply relabels residues. Neither can invalidate a pass.
+    for u in letters:
+        for v in letters:
+            uv=[v[x] for x in u]
+            V=[p for p in V if grid_label(uv,p,m,l,g)]
+            E=[(p,q) for p,q in E if p in V and q in V and grid_label(uv,p*q,m,l,g)]
+            if not V: return [],[]
+    return V,E
+
 def sync(letters,n):
     # Pair merging by reverse reachability from diagonals.
     back=[[] for _ in range(n*n)]
@@ -68,7 +106,7 @@ def sync(letters,n):
                 todo.append(z)
     return len(visited)==n*(n+1)//2
 
-def certify(offset1,offset2,letters,index=0,check_sync=True):
+def certify(offset1,offset2,letters,index=0,check_sync=True,refine=True):
     f=letters[index]
     n=len(f)
     if n<5 or n%2==0 or gcd(n,offset1-offset2)!=1:
@@ -87,8 +125,10 @@ def certify(offset1,offset2,letters,index=0,check_sync=True):
     good=lambda t: (m%t==0 or l%t==0) and all(grid_label(h,t,m,l,g) for h in letters)
     V=[p for p in primes(n) if good(p)]
     E=[(p,q) for p,q in combinations(V,2) if good(p*q)]
+    if refine and four_cycle(V,E):
+        V,E=refine_two(letters,m,l,V,E)
     if not V: status='certified including synchronization'
-    elif long_cycle(V,E): status='inconclusive'
+    elif four_cycle(V,E): status='inconclusive'
     elif not check_sync: status='conditional on synchronization'
     else:
         refl=[[ (a-i)%n for i in range(n)] for a in (offset1,offset2)]
@@ -130,6 +170,7 @@ if __name__=='__main__':
     for mask in range(1<<len(pairs)):
         E={e for i,e in enumerate(pairs) if mask>>i&1}
         assert long_cycle(V,E)==any(c<=E for c in cycles)
+        assert bool(four_cycle(V,E))==any(len(c)==4 and c<=E for c in cycles)
     rng=Random(744)
     for g in (3,7,77):
         f=family(g)
