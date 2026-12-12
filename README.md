@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [One extra suffix and eleven local representatives](notes/eleven-slots.md) bounds the ordinary deficit through eleven cuts and repairs it using the next suffix.
 * [Nine deficient cuts on a unique shortest reset](notes/delay-obstruction.md) disproves the simultaneous cut certificate even for strongly connected binary automata.
 * [Periodic indegree imbalances](notes/periodic.md) gives a divisibility criterion in arbitrary degree under the two-reflection hypotheses.
 * [Repetition forced by nine cuts](notes/nine-repetition.md) shows that a deficiency requires nonadjacent equal gaps and, on a lexicographically first shortest word, identical factors.
