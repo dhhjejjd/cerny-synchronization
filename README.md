@@ -3,6 +3,7 @@
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
 * [Periodic indegree imbalances](notes/periodic.md) gives a divisibility criterion in arbitrary degree under the two-reflection hypotheses.
+* [Endpoint replacements and the fixed tight quotient](notes/arc-basis.md) extends the prescribed classical tight list to a basis and bounds the shortfall for fixed-size subcollections.
 * [Combining several non-tight cuts](notes/multi-reserve.md) proves a weighted joint bound and tests pair and triple pruning with a classical limit example.
 * [Reserving a cut space alongside the tight segment](notes/row-reserve.md) bounds joint rank by restricting inside pairs and solving one local equation per outside state.
 * [A gap for every vertex order](notes/order-gap.md) gives a seven-state counterexample to exact elimination and a rank guarantee for block elimination.
