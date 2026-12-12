@@ -3,6 +3,7 @@
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
 * [Periodic indegree imbalances](notes/periodic.md) gives a divisibility criterion in arbitrary degree under the two-reflection hypotheses.
+* [Three odd prime divisors](notes/three-primes.md) proves the two-reflection bound with a rank n−2 letter for arbitrary positive exponents on three distinct odd primes.
 * [Two prime divisors](notes/staircase.md) proves the square bound for two generating reflections and a rank n−2 letter in degree p^a q^b for distinct odd primes.
 * [Two binary tests](notes/two-tests.md) treats rank n−2 in odd degree when the matching periods have proper lcm or the letter preserves one coordinate.
 * [Overlapping periods](notes/overlap.md) proves the square bound for two generating reflections and a rank n−2 letter when n is a product of three odd primes, allowing repetition.
