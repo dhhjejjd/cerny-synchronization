@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Periodic indegree imbalances](notes/periodic.md) gives a divisibility criterion in arbitrary degree under the two-reflection hypotheses.
 * [Two reflections in semiprime degree](notes/semiprime-reflections.md) proves the square bound for a natural dihedral action with arbitrary additional letters.
 * [Rooted inverse images](notes/round14-proof.txt) gives a sharp square bound and an equality classification under additional hypotheses. The [canonical Lean theorem](notes/round14Automaton.lean) covers the rooted square bound.
 * [Splits and rank deficiency](notes/round13-proof.txt) and [former-rank images](notes/round15-former-bridge.txt) give intermediate bounds.
