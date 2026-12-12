@@ -3,6 +3,7 @@
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
 * [Periodic indegree imbalances](notes/periodic.md) gives a divisibility criterion in arbitrary degree under the two-reflection hypotheses.
+* [Repetition forced by nine cuts](notes/nine-repetition.md) shows that a deficiency requires nonadjacent equal gaps and, on a lexicographically first shortest word, identical factors.
 * [Four-state support and nine-cut spacing](notes/nine-spacing.md) classifies possible nine-cut failures and excludes them under an interval length condition.
 * [Independent representatives through eight cuts](notes/eight-cuts.md) proves a sharp local result under interval deletion and bounds the support of any minimal failure.
 * [Timing of three-cut obstructions](notes/triple-timing.md) uses equal-length prefix replacement to obtain one direction passing all triple tests.
