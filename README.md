@@ -3,6 +3,7 @@
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
 * [Periodic indegree imbalances](notes/periodic.md) gives a divisibility criterion in arbitrary degree under the two-reflection hypotheses.
+* [Pair distances and terminal cut rank](notes/tight-pairs.md) bounds the rank deficit on every pair-tight terminal segment and gives a local independence test.
 * [Bounded interval replacements](notes/bounded-replacements.md) gives exponentially long reset words whose shortest improving replacement is just two letters shorter than an optimal reset.
 * [Cut spaces of shortest reset words](notes/shortest-cuts.md) proposes a general certificate, gives a trace-zero basis for the classical family and shows why testing interval deletions alone fails exponentially.
 * [Separated four-cycle periods](notes/separated.md) gives an analytic rank bound and a small check of the limits of uniform extension.
