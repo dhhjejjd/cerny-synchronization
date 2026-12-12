@@ -3,6 +3,7 @@
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
 * [Periodic indegree imbalances](notes/periodic.md) gives a divisibility criterion in arbitrary degree under the two-reflection hypotheses.
+* [Weighted row ranks](notes/row-slots.md) gives a joint matching test for all cuts and proves its sharpness on classical words.
 * [Latest starting vertices](notes/latest-start.md) gives a degree obstruction and a computer-assisted rank bound for chronological completion through a seven-state check.
 * [Component cancellation](notes/component-pairs.md) proves completion for components covered by two vertices and gives an overlap test.
 * [Bridge constraints](notes/bridge-pairs.md) extends fixed pair completion to graphs with vertex-disjoint cycles via a weighted cut identity.
