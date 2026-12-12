@@ -3,6 +3,7 @@
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
 * [Periodic indegree imbalances](notes/periodic.md) gives a divisibility criterion in arbitrary degree under the two-reflection hypotheses.
+* [Pivot orders for suffixes of rank two](notes/pivot-orders.md) gives an exact elimination test, a positive case for pairs and an infinite separation on deletion-minimal words.
 * [Forests for simultaneous cut certificates](notes/forest-cuts.md) gives a whole-word graph test and proves simultaneous independence for large prefix images with a mixed extension.
 * [Pair distances and terminal cut rank](notes/tight-pairs.md) bounds the rank deficit on every pair-tight terminal segment and gives a local independence test.
 * [Bounded interval replacements](notes/bounded-replacements.md) gives exponentially long reset words whose shortest improving replacement is just two letters shorter than an optimal reset.
