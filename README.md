@@ -3,6 +3,7 @@
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
 * [Periodic indegree imbalances](notes/periodic.md) gives a divisibility criterion in arbitrary degree under the two-reflection hypotheses.
+* [Reserving a cut space alongside the tight segment](notes/row-reserve.md) bounds joint rank by restricting inside pairs and solving one local equation per outside state.
 * [A gap for every vertex order](notes/order-gap.md) gives a seven-state counterexample to exact elimination and a rank guarantee for block elimination.
 * [Shared cycles in cut spaces](notes/shared-cycles.md) gives a vertex elimination bound and a quadratic rank loss missed by testing cycles separately.
 * [Reusing state pairs along chains](notes/chain-cuts.md) combines nested prefix images with tight cuts and describes the exact rank loss by vector-valued circulations.
