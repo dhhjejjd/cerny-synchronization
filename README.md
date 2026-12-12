@@ -3,6 +3,7 @@
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
 * [Periodic indegree imbalances](notes/periodic.md) gives a divisibility criterion in arbitrary degree under the two-reflection hypotheses.
+* [Separated four-cycle periods](notes/separated.md) gives an analytic rank bound and a small check of the limits of uniform extension.
 * [Four-cycles of period 105L](notes/cycle-105.md) uses a sparse average and a finite rank certificate for an infinite family of target periods.
 * [A four-cycle is necessary](notes/four-cycle.md) allows longer cycles, restricts triangle-free failures to four prime coordinates, and adds a second round of label tests.
 * [A cycle obstruction in arbitrary odd degree](notes/cycle-obstruction.md) gives a transition-table test for two generating reflections with a rank n−2 letter and an exponential bound under fixed indegrees.
