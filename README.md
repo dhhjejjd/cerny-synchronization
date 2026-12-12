@@ -3,6 +3,7 @@
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
 * [Periodic indegree imbalances](notes/periodic.md) gives a divisibility criterion in arbitrary degree under the two-reflection hypotheses.
+* [A forced conflict for graph path certificates](notes/route-obstruction.md) gives a binary obstruction from five states onward and a completion using locally ordered sets.
 * [Path matrices on connected graphs](notes/graph-basis.md) proves independence for arbitrary shortest-path ties off path graphs and gives an explicit determinant for growth from a cycle.
 * [A tree basis for cut matrices](notes/tree-basis.md) completes all path matrices on any branching tree, with determinant of absolute value two and one explicit binary relation.
 * [Endpoint replacements and the fixed tight quotient](notes/arc-basis.md) extends the prescribed classical tight list to a basis and bounds the shortfall for fixed-size subcollections.
