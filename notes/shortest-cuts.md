@@ -31,7 +31,7 @@ Here x ⊗ y sends z to y(z)x. The vectors in U_i are sum-zero columns
 supported on S_i. The covectors in B_i are functions constant on the
 suffix fibres, modulo constants. Every operator in A_i has trace zero.
 
-**Open question.** Does each automaton admit a shortest reset satisfying
+**Question (answered negatively by the [delay construction](delay-obstruction.md)).** Does each automaton admit a shortest reset satisfying
 
     dim sum_(i in I) A_i ≥ |I|                           (2)
 
@@ -156,6 +156,5 @@ arguments are paper proofs. No priority claim is made.
 
 For context see [Volkov's survey](https://arxiv.org/abs/2508.15655)
 and [Rodaro and Venturi](https://arxiv.org/abs/2612.02285) on smallest
-counterexamples. The outstanding step is to exploit the full replacement
-condition (1), or find a genuine shortest-word obstruction to (2).
+counterexamples. The [delay construction](delay-obstruction.md) satisfies (1) and violates (2).
 No improved general upper bound is claimed.
