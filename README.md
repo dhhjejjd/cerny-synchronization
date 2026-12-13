@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [A boundary test without an exchange letter](notes/boundary-cone.md) uses short word imbalances and applies to a three-letter family with no transposition in its semigroup.
 * [An adjacent exchange](notes/adjacent-transfer.md) proves a boundary estimate on a family where charging a whole transfer layer exceeds the square.
 * [Skipped mixed orders](notes/skipped-levels.md) characterizes all possible target sizes and charges transfer costs separately at each layer.
 * [Successive frequency layers](notes/transfer-layers.md) give a two-reflection bound for mixed orders on a proper period, including only pq active in every degree p^a q with a ≥ 2.
