@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Covering lower orders](notes/covering.md) uses auxiliary short words to remove lower frequencies and classifies gaps without active prime powers below min(3p,2q) sites.
 * [Several maximal gaps](notes/multiple-gaps.md) proves the two-prime reflection bound below 2p sites of either sign and gives a budget without a sign restriction.
 * [Paying for a chain of missing orders](notes/chain-payment.md) includes complete lines at the least-prime sign threshold for two odd primes.
 * [The first exceptional sign pattern](notes/boundary-line.md) classifies the equality case for odd primitive projections and gives a position test for two reflections.
