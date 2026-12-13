@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Moving the missing site](notes/tailcost.md) limits the asymptotic saving from sharing nonlinear features to one sixth of the separate cost on the classical family.
 * [Adjacent phase costs](notes/windows2.md) proves a quadratic global lower bound on shared nonlinear directions in the classical example.
 * [Shared features and schedules](notes/shared.md) removes the rank and separation assumptions from the classical local lower bound and characterizes global nonlinear cost by two kinds of rounds.
 * [Counting nonlinear coordinates](notes/nonlinear.md) gives the exact minimum per size for the classical family under the separate tight rank budget and a local obstruction for shared spaces.
