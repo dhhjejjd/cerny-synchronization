@@ -157,4 +157,4 @@ with other sizes available at their earliest distances. The columns
 are n, witness cases checked and B. The earlier [schedule search](check-shared.py)
 and [construction checker](check-nonlinear.py) give independent
 finite comparisons. These computations are not a formalization.
-No claim is made about the unrestricted-rank minimum.
+[Free closure](saturation.md) later removes the rank restriction.
