@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Paying for a chain of missing orders](notes/chain-payment.md) includes complete lines at the least-prime sign threshold for two odd primes.
 * [The first exceptional sign pattern](notes/boundary-line.md) classifies the equality case for odd primitive projections and gives a position test for two reflections.
 * [Few positive coordinates](notes/sparse-grid.md) gives a primitive projection lemma and a two-reflection test counting overloaded outputs, and disproves automatic top-space inclusion.
 * [Small invariant grids](notes/small-grid.md) removes row conservation from the isolated top argument and allows selected spectral tests amid additional active orders.
