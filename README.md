@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Extra wait for a positive gain](notes/delay.md) propagates a cone test to deeper layers and charges only increases in the expansion bound.
 * [Drops of several blocks](notes/drops.md) bounds the formal dimension by the drop plus one and strengthens the saving across target sizes for arbitrary letter ranks.
 * [Short directed differences](notes/projected.md) removes letter frequencies before testing a cone and gives an infinite synchronizing obstruction to automatic short-word covering.
 * [Covering lower orders](notes/covering.md) uses auxiliary short words to remove lower frequencies and classifies gaps without active prime powers below min(3p,2q) sites.
