@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Cross-size sharing](notes/slices.md) tracks rank, nonlinearity and sharing simultaneously and rules out fixed slice budgets on six states.
 * [Free closure and a six-state separation](notes/saturation.md) removes the classical rank cap and gives exact costs of 11, 8 and 7 at successive ranks for another extremal automaton.
 * [Exact cost of shared nonlinear features](notes/exactshare.md) proves that sharing saves nothing at the tight rank on the classical family and determines the unique optimal payment pattern.
 * [Moving the missing site](notes/tailcost.md) limits the asymptotic saving from sharing nonlinear features to one sixth of the separate cost on the classical family.
