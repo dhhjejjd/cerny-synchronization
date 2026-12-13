@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Short word imbalances](notes/word-growth.md) remove the staircase width restriction under a rank test on short words.
 * [A sector obstruction](notes/sector-obstruction.md) shows why optimizing nonnegative placement weights alone cannot give a uniform two-prime reserve.
 * [Two active prime orders](notes/paired-orders.md) gives a two-reflection bound for p^a q^b under a width condition on the inactive mixed orders.
 * [One active prime order](notes/prime-anchor.md) proves the two-reflection bound in degree p^a q for distinct primes with p odd and order p active.
