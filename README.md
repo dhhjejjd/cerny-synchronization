@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Delay of the first witness](notes/first-witness-delay.md) gives an exact n/2−1 example and a separate expansion test for balanced targets.
 * [Witnesses inside a subgroup](notes/subgroup-witnesses.md) removes the generation hypothesis for synchronizing inputs and exhibits an exact n/2 delay before the steps generate.
 * [Generating steps](notes/generating-steps.md) allows several directed witnesses whose steps generate the cycle together, even if none is a unit.
 * [One directed boundary](notes/directed-boundary.md) counts the sizes requiring long placements and works even for a pointed imbalance cone.
