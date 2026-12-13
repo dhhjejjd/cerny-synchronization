@@ -18,8 +18,8 @@ rank-one representatives. For n ≥ 9 this also holds when the selection
 may include position zero, with C_0 = V ⊗ B_1.
 
 These are local statements for arbitrary alphabet size. A simultaneous
-choice for all L positions would imply L ≤ (n−1)². Whether such a
-choice always exists remains open here. The restriction n ≥ 9 in the
+choice for all L positions would imply L ≤ (n−1)². A [binary counterexample](rotation-obstruction.md)
+rules out this global choice in general. The restriction n ≥ 9 in the
 last assertion is a sufficient condition.
 
 ## Why ten cannot have rank eight
