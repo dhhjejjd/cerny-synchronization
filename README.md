@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Charging original edges](notes/origin-pairs.md) bounds contraction costs by a conflict graph and proves NP-completeness for the worst subset of a prescribed policy.
 * [Histories of small edge sets](notes/edge-history.md) gives a polynomial bound computation at fixed width and an unbounded gap for estimating a prescribed policy.
 * [Tight prices](notes/tight-prices.md) excludes single-letter-prefix ordered tree certificates on six states and gives a simultaneous accounting rule.
 * [Ordered contractions of a moving tree](notes/peeling.md) gives an amortized reset certificate and a five-state separation between uniform and variable prices.
