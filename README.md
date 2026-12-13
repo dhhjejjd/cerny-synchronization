@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [One directed boundary](notes/directed-boundary.md) counts the sizes requiring long placements and works even for a pointed imbalance cone.
 * [A boundary test without an exchange letter](notes/boundary-cone.md) uses short word imbalances and applies to a three-letter family with no transposition in its semigroup.
 * [An adjacent exchange](notes/adjacent-transfer.md) proves a boundary estimate on a family where charging a whole transfer layer exceeds the square.
 * [Skipped mixed orders](notes/skipped-levels.md) characterizes all possible target sizes and charges transfer costs separately at each layer.
