@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Extra dimensions on the tight segment](notes/tight-surplus.md) covers arbitrarily many tight cuts together with three unrestricted internal cuts.
 * [Triangular representatives for tight cuts](notes/triangular-reserve.md) preserves a whole nested family of ordinary cut spaces alongside arbitrarily many enlarged tight cuts.
 * [One extra suffix and eleven local representatives](notes/eleven-slots.md) bounds the ordinary deficit through eleven cuts and repairs it using the next suffix.
 * [Nine deficient cuts on a unique shortest reset](notes/delay-obstruction.md) disproves the simultaneous cut certificate even for strongly connected binary automata.
