@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Tight prices](notes/tight-prices.md) excludes single-letter-prefix ordered tree certificates on six states and gives a simultaneous accounting rule.
 * [Ordered contractions of a moving tree](notes/peeling.md) gives an amortized reset certificate and a five-state separation between uniform and variable prices.
 * [Splitting and returning across a cut](notes/split-return.md) gives a pair-graph criterion without cycle letters and removes the size threshold for flexible prime cycles.
 * [Flexible returns to a prime cycle](notes/flexible-core.md) forces synchronization from a split and selectable destinations without fixed labels.
