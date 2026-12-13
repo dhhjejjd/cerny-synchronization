@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Splitting and returning across a cut](notes/split-return.md) gives a pair-graph criterion without cycle letters and removes the size threshold for flexible prime cycles.
 * [Flexible returns to a prime cycle](notes/flexible-core.md) forces synchronization from a split and selectable destinations without fixed labels.
 * [Selective return](notes/selective-return.md) bounds reset length using label-preserving paths to a cyclic subset.
 * [Stationary mass levels](notes/weighted-levels.md) gives a potential for inverse growth and a stronger bound for weighted point differences.
