@@ -128,5 +128,5 @@ first-free-position inequalities. For n=16 the simple bound gives
 38 and the count relaxation gives 41, against a construction cost
 of 49. These are lower bounds, not exact schedule costs. A separate
 matching recurrence checks the numerical comparison through n=1000.
-No formalization is claimed. The exact shared cost and the general
-reset bound remain open here.
+No formalization is claimed. The [exact shared cost](exactshare.md) is now known.
+The general reset bound remains open here.

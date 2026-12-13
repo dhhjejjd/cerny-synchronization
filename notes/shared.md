@@ -151,7 +151,7 @@ minimum b from the two-choice search is as follows.
 | b | 0 | 1 | 2 | 4 | 6 | 9 | 12 | 16 | 20 | 25 | 30 | 36 |
 
 Each equals the sum of the local minima. Equality for arbitrary n
-remains open here. The search keeps the certified family and the
+is proved in [Exact cost](exactshare.md). The search keeps the certified family and the
 cost in unrestricted rounds. At equal elapsed time a certified
 superset with no greater cost dominates by monotonicity. The
 forced interval order requires n(n-2) rounds and fixes one required

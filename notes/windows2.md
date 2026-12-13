@@ -130,6 +130,6 @@ The final columns give a lower bound from the weaker count-only
 rule and the construction cost. For n=15 these are 27 and 42.
 This finite verification is not a formal proof.
 
-Whether the full construction cost is necessary remains open here.
+The [later proof](exactshare.md) shows the full cost is necessary.
 The argument concerns the complexity of this certificate for the
 classical family. It gives no new reset bound for arbitrary automata.
