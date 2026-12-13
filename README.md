@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Flexible returns to a prime cycle](notes/flexible-core.md) forces synchronization from a split and selectable destinations without fixed labels.
 * [Selective return](notes/selective-return.md) bounds reset length using label-preserving paths to a cyclic subset.
 * [Stationary mass levels](notes/weighted-levels.md) gives a potential for inverse growth and a stronger bound for weighted point differences.
 * [Intersecting grid constraints](notes/grid-closure.md) proves the two-reflection bound for upward closed active orders on two odd primes, and a pairwise version on three, without a rank restriction.
