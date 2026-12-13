@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Averaging raw words before a single return](notes/rawlaw.md) allows splitting basins and nonsynchronizing padded maps under a projected mean condition.
 * [A prime cycle in one congruence class](notes/basin.md) lifts a quotient bound and gives an infinite family where waiting for a full return after every letter incurs cubic cost.
 * [Balanced returns on equal prime cycles](notes/balanced.md) drops fibre divisibility at height zero, for two cycles at any height, and when the cycle totals span all contrasts.
 * [Changing measures under an averaged law](notes/mixture.md) drops cycle independence of the return distributions and gives two square criteria for equal prime cycles.
