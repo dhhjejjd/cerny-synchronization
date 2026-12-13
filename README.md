@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Changing measures under an averaged law](notes/mixture.md) drops cycle independence of the return distributions and gives two square criteria for equal prime cycles.
 * [Returns with a common output law across input cycles](notes/orbitlaw.md) bounds the number of blocks using cyclotomic components, allowing the measure to change after each growth step.
 * [Neutral returns](notes/neutral.md) removes the weighted imbalance hypothesis for two equal prime cycles of length at least 29 with two-to-one traffic and synchronizing returns.
 * [Unequal traffic on two prime cycles](notes/massprime.md) proves the square for a class of returns with a two-to-one crossing ratio by restricting exceptional masses modulo the cycle length.
