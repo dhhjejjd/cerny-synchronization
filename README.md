@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [The two-reflection bound in odd degree p²q](notes/transfer-p2q.md) treats arbitrary additional letters by transferring the order-pq space through a letter.
 * [The remaining spectrum in odd degree p²q](notes/residual-p2q.md) reduces the reflection problem to a single active order and gives a sufficient condition on the first detection time of the top order.
 * [An active order q](notes/second-prime.md) extends the two-reflection bound in odd degree p^a q to either active prime order.
 * [Short word imbalances](notes/word-growth.md) remove the staircase width restriction under a rank test on short words.

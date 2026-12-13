@@ -17,6 +17,9 @@ of length at most C+1 detects order n. In particular C ≥ 2. Thus any
 counterexample here would need the single active order pq and every
 word through length C+1 would have to miss order n.
 
+The [transfer argument](transfer-p2q.md) now resolves the residual case
+without requiring this first-detection deadline.
+
 ## Reduction
 
 The [two prime-order results](second-prime.md) handle activity of p
