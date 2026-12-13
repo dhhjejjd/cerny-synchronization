@@ -34,8 +34,8 @@ representatives in the C_i and hence L ≤ (n−1)². More precisely
 
     dim sum_(i in I) C_i ≥ F(I).
 
-This is a sufficient test. We do not know that every synchronizing
-automaton admits a shortest word passing it.
+This sufficient test [fails on an infinite binary family](layer-obstruction.md)
+even though all enlarged representatives can be chosen independently.
 
 **Proof.** In a separate copy of the sum-zero space per layer use the
 incidence vector of each offered edge. Their rank for I is F(I) by
