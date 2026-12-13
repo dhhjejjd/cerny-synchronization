@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Joint projections for arbitrary forest deficits](notes/joint-cuts.md) bounds the required split arity and proves the decoder family misses exactly one layer choice.
 * [Splitting output states](notes/split-rank.md) detects every strict gain over the forest score and resolves the dimension test when that score falls short by one.
 * [A loss in the forest layers](notes/layer-obstruction.md) gives unique shortest binary resets that fail the layer test while admitting independent enlarged representatives at every position.
 * [Packing all positions into forest layers](notes/forest-layers.md) gives a joint sufficient test using adjacent suffix partitions, with equality on the classical family.
