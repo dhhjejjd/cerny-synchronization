@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Binary expansion before real cone coverage](notes/binary-cone.md) separates the deadlines by a linear gap and gives a size-specific subspace test allowing losses.
 * [Counting reversible directions](notes/bridge.md) propagates a short-word cone modulo an earlier test and counts its full dimension in the expansion budget.
 * [Flat delays and the sign of the first change](notes/plateau.md) shows that maximal extra waits can stay constant at every depth and bounds their cost by the sizes of delayed targets.
 * [Extra wait for a positive gain](notes/delay.md) propagates a cone test to deeper layers and charges only increases in the expansion bound.
