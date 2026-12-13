@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Intersecting grid constraints](notes/grid-closure.md) proves the two-reflection bound for upward closed active orders on two odd primes, and a pairwise version on three, without a rank restriction.
 * [Block sizes at a single merge](notes/merge-sizes.md) gives a square-root allowance for expansion delay under a balanced partition hypothesis.
 * [Binary masks in the imbalance filtration](notes/binary-filtration.md) gives a conditional reset bound for general complete automata by counting the remaining sizes.
 * [Delay of the first witness](notes/first-witness-delay.md) gives an exact n/2−1 example and a separate expansion test for balanced targets.
