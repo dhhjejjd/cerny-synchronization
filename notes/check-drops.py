@@ -21,7 +21,8 @@ def reserve(n,b):
 def rank(rows):
     piv={}
     for row in rows:
-        for i,a in enumerate(row):
+        for i in range(len(row)):
+            a=row[i]
             if not a: continue
             if i not in piv:
                 piv[i]=row

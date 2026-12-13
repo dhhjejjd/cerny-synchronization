@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Counting reversible directions](notes/bridge.md) propagates a short-word cone modulo an earlier test and counts its full dimension in the expansion budget.
 * [Flat delays and the sign of the first change](notes/plateau.md) shows that maximal extra waits can stay constant at every depth and bounds their cost by the sizes of delayed targets.
 * [Extra wait for a positive gain](notes/delay.md) propagates a cone test to deeper layers and charges only increases in the expansion bound.
 * [Drops of several blocks](notes/drops.md) bounds the formal dimension by the drop plus one and strengthens the saving across target sizes for arbitrary letter ranks.
