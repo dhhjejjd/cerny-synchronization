@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Neutral returns](notes/neutral.md) removes the weighted imbalance hypothesis for two equal prime cycles of length at least 29 with two-to-one traffic and synchronizing returns.
 * [Unequal traffic on two prime cycles](notes/massprime.md) proves the square for a class of returns with a two-to-one crossing ratio by restricting exceptional masses modulo the cycle length.
 * [Counting unresolved sizes on a permutation](notes/returnlevels.md) allows return words of arbitrary rank and proves the square on two equal odd cycles with a transient chain of any length.
 * [A repeated word for two cycles](notes/sweep.md) proves a reset bound of 2m^2+11m-3 on the 3m-state family with a forced long pair segment.
