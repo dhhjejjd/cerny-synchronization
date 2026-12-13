@@ -114,7 +114,7 @@ visits after leaving the singleton. It must therefore spend at
 most n(n-3)-2 on sizes 3 through n-1 together. This is a necessary
 compensation, not an upper bound on the length of a reset. The
 first growth path alone need not extend optimally to the full
-set. We do not establish the square for the entire family here.
+set. [A repeated word](sweep.md) proves the square for this family.
 
 Run [check-stretch.py](check-stretch.py) with Python 3.10+ and
 assertions enabled. It constructs the forward letters, checks

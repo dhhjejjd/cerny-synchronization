@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [A repeated word for two cycles](notes/sweep.md) proves a reset bound of 2m^2+11m-3 on the 3m-state family with a forced long pair segment.
 * [An unavoidable pair cost](notes/stretch.md) gives infinitely many strongly connected binary examples whose unique nonsingleton letter fibre needs n+2 steps for its first growth.
 * [Cross-size sharing](notes/slices.md) tracks rank, nonlinearity and sharing simultaneously and rules out fixed slice budgets on six states.
 * [Free closure and a six-state separation](notes/saturation.md) removes the classical rank cap and gives exact costs of 11, 8 and 7 at successive ranks for another extremal automaton.
