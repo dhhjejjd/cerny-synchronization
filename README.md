@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Repeated links form paths](notes/double-links.md) uses the timing of shared two-block positions to restrict mixed failures to four-state concentrations or multiple cycles.
 * [Sharing costs between forest labels](notes/mixed-labels.md) forces a four-block space in mixed height-two and height-three failures with no residual gain.
 * [Counting positions of maximum height](notes/top-height.md) bounds repeated suffix spaces at arbitrary height and restricts mixed failures at heights two and three.
 * [Two-dimensional splits and repeated suffix spaces](notes/two-dimensional-cuts.md) restricts minimal failures and excludes forest deficits up to two on low internal positions.
