@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [A two-period budget](notes/two-period-budget.md) handles overlapping inactive periods with full lcm under a prime-power spectral condition.
 * [Combining folded periods](notes/folded-budget.md) proves the two-reflection bound for a class with full-period indegree imbalance.
 * [Compression from cliques of slow pairs](notes/slow-cliques.md) bounds each compression stage by a rank on the pair-distance graph.
 * [A binary obstruction to enlarged cut spaces](notes/rotation-obstruction.md) disproves the global independent representative criterion even for unique shortest resets.
