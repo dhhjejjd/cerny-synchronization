@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Shared features and schedules](notes/shared.md) removes the rank and separation assumptions from the classical local lower bound and characterizes global nonlinear cost by two kinds of rounds.
 * [Counting nonlinear coordinates](notes/nonlinear.md) gives the exact minimum per size for the classical family under the separate tight rank budget and a local obstruction for shared spaces.
 * [A sharp degree threshold](notes/degree.md) proves a linear lower bound for polynomial inverse-set features over any field and matches it with one nonlinear coordinate per size.
 * [Inverse steps of either sign](notes/global-cut.md) charges all target sizes to one dimension budget and gives a family requiring a decrease along every inverse reset path.
