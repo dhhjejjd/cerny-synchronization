@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Compression from cliques of slow pairs](notes/slow-cliques.md) bounds each compression stage by a rank on the pair-distance graph.
 * [A binary obstruction to enlarged cut spaces](notes/rotation-obstruction.md) disproves the global independent representative criterion even for unique shortest resets.
 * [Exponentially many consecutive windows](notes/exponential-windows.md) rules out a polynomial window bound in the joint suffix dimension on unique shortest resets.
 * [Repeated windows in dimension four](notes/four-dimensional-windows.md) bounds the number of disjoint witness pairs and forces a five-block partition at equality.
