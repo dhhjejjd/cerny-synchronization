@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Few positive coordinates](notes/sparse-grid.md) gives a primitive projection lemma and a two-reflection test counting overloaded outputs, and disproves automatic top-space inclusion.
 * [Small invariant grids](notes/small-grid.md) removes row conservation from the isolated top argument and allows selected spectral tests amid additional active orders.
 * [Isolating the top order](notes/isolated-top.md) bounds inverse expansion from a signed short-word test and pays for a two-step test across arbitrarily long gaps.
 * [Charging original edges](notes/origin-pairs.md) bounds contraction costs by a conflict graph and proves NP-completeness for the worst subset of a prescribed policy.
