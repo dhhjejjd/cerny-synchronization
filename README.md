@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Counting positions of maximum height](notes/top-height.md) bounds repeated suffix spaces at arbitrary height and restricts mixed failures at heights two and three.
 * [Two-dimensional splits and repeated suffix spaces](notes/two-dimensional-cuts.md) restricts minimal failures and excludes forest deficits up to two on low internal positions.
 * [Joint projections for arbitrary forest deficits](notes/joint-cuts.md) bounds the required split arity and proves the decoder family misses exactly one layer choice.
 * [Splitting output states](notes/split-rank.md) detects every strict gain over the forest score and resolves the dimension test when that score falls short by one.
