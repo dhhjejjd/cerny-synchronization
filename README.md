@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Exponentially many consecutive windows](notes/exponential-windows.md) rules out a polynomial window bound in the joint suffix dimension on unique shortest resets.
 * [Repeated windows in dimension four](notes/four-dimensional-windows.md) bounds the number of disjoint witness pairs and forces a five-block partition at equality.
 * [The terminal four-block space](notes/terminal-label.md) removes the concentration restriction for forests and shows that a failure needs a cycle of distinct planes.
 * [Repeated links form paths](notes/double-links.md) uses the timing of shared two-block positions to restrict mixed failures to four-state concentrations or multiple cycles.
