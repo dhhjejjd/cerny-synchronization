@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [A sharp degree threshold](notes/degree.md) proves a linear lower bound for polynomial inverse-set features over any field and matches it with one nonlinear coordinate per size.
 * [Inverse steps of either sign](notes/global-cut.md) charges all target sizes to one dimension budget and gives a family requiring a decrease along every inverse reset path.
 * [Binary expansion before real cone coverage](notes/binary-cone.md) separates the deadlines by a linear gap and gives a size-specific subspace test allowing losses.
 * [Counting reversible directions](notes/bridge.md) propagates a short-word cone modulo an earlier test and counts its full dimension in the expansion budget.
