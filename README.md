@@ -2,6 +2,7 @@
 
 These notes study the length of a shortest word mapping all states of a deterministic automaton to one state. The general Černý conjecture remains open here.
 
+* [Two distinct exceptional outputs](notes/distinctgate.md) uses separate suppression of the outputs and shares the entry letter with a prime-cycle reset.
 * [Two exceptional inputs with a common image](notes/twogate.md) creates a pair of missing points at a prescribed distance on a prime cycle and pays for the final rotation.
 * [A prime cycle with one exceptional input](notes/gate.md) handles a strongly biased letter without an average law, including binary automata with a prime cycle of size at most half the state count.
 * [Averaging raw words before a single return](notes/rawlaw.md) allows splitting basins and nonsynchronizing padded maps under a projected mean condition.
